@@ -1,4 +1,4 @@
-# Ghost Pipes Codex — Chapter 01: The Manifest (v2.2)
+# Ghost Pipes Codex — Chapter 01: The Manifest (v2.3)
 
 > **Ground Truth Directive:** This set of documents constitutes the absolute physical "Ground Truth" for the Ghost Pipes project. It defines the physical existence, hardware specifications, and analog/digital I/O of all gear across the primary project islands. Physical hardware routing definitions in these documents must always be prioritized before any software logic, DAW configurations, or MIDI CC mappings.
 
@@ -14,9 +14,12 @@ This chapter was split from a single monolithic file (`GHOST_PIPES_CODEX_V1.9_CH
 - [[01.7-workstation]] — "The Commodore" — physical nodes, wiring, full plugin manifest
 - [[01.8-bridge]] — Global data routing, DIN highway, omniport network, stage snake mapping, master cabling manifest
 - [[01.9-neural-ripple-concerns]] — Consolidated failure modes & operational ripple effects
+- [[01.9a-hardware-wishlist]] — Hardware wants (not owned; not part of the physical manifest until purchased) — new in v2.3
 - [[open-flags]] — Running list of unresolved decisions and unconfirmed assumptions across all sections
 
 ## Revision note
+**v2.3 (November 2026)** supersedes v2.2. Changed: [[01.7-workstation]] (Section I Dell storage — 2TB G70 Pro installed, hard split; Section II P-6/EP-40 data hooks removed and the WING USB vocal return path documented; Section III plugin manifest reconciled — new owned entries, category fixes, Serum removed, Reference/Educational category, wishlist replaced, limitations-as-constraints principle adopted, recovery map extended); [[01.6-synth-bay]] (Roland P-6 and TE EP-40 removed; SC16-I/O and cabling text updated; Mantra wording corrected to not-owned/planned); [[01.9-neural-ripple-concerns]] (P-6 loop-dependency bullet removed); [[open-flags]] (#6, #8, #10–#14 updated; #16–#22 added); new [[01.9a-hardware-wishlist]]. Unchanged: 01.1, 01.2, 01.4, 01.5, 01.8. Physical-routing consequences of the P-6/EP-40 removal are flagged, not resolved ([[open-flags]] #16).
+
 **v2.2 (October 2026)** supersedes v2.1. Only [[01.7-workstation]] Section III (plugin/software manifest) and [[open-flags]] changed: reconciled against the October 2026 Definitive Plugin & Software Update — ownership gaps closed, deployment state recorded (Ableton installed; third-party plugin deployment not yet begun), Tritik Krush restored, Neural DSP Mantra / Darkglass Ultimate removed from owned/committed lists, wishlist cleaned up, recovery map added. All physical hardware sections are unchanged.
 
 **v2.1** rebuilt the 1.7.III plugin manifest against the curated Plug In Matrix (102 titles).

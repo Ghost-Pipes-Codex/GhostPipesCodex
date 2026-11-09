@@ -1,11 +1,13 @@
 # GHOST PIPES CODEX — CHAPTER 01: THE MANIFEST
-## Project: Ghost Pipes | Version: v2.2 (compiled single-file edition)
+## Project: Ghost Pipes | Version: v2.3 (compiled single-file edition)
 
 > **Ground Truth Directive:** This document constitutes the absolute physical "Ground Truth" for the Ghost Pipes project. It defines the physical existence, hardware specifications, and analog/digital I/O of all gear across the primary project islands. Physical hardware routing definitions in this chapter must always be prioritized before any software logic, DAW configurations, or MIDI CC mappings.
 >
 > This is the compiled single-file edition of chapter-01, generated from the per-section source files in `/chapter-01` for tools (GPT, Gemini, etc.) that work best with one document rather than browsing multiple files. The per-section files in `/chapter-01` remain the actively-edited source; this file is regenerated from them each time chapter-01 is updated. If the two ever appear to disagree, the per-section `/chapter-01` files win.
 >
-> **v2.2 revision note (October 2026):** Supersedes v2.1. Only Section 1.7.III (the plugin/software manifest) and the Open Flags changed, reconciled against the October 2026 Definitive Plugin & Software Update: ownership gaps closed; deployment state recorded (Ableton Live installed on the Dell 7550, third-party plugin deployment not yet begun — ownership is tracked separately from installation/activation); Tritik Krush restored; FOCUS TIME, Scintillate, Retrospect, Gneiss (Free Tier), VRAC+, and Motion: Fractal (Full) resolved; Eventide Blackhole, Phase Fiasco KAZU, the Dan Mayo Everything Bundle, and Audiomodern Loopmix added as owned; UJAM Select 5 contents and MELLOW 2 resolved; hardware-bundled entitlements resolved as owned; Neural DSP Mantra and Darkglass Ultimate removed from the owned/committed lists (not owned); compact recovery map added. Open Flags #10–#13 updated, #14–#15 added. All physical hardware sections (1.1, 1.2, 1.4, 1.5, 1.6, 1.8, 1.9) are unchanged from v2.1.
+> **v2.3 revision note (November 2026):** Supersedes v2.2. Changed: Section 1.7 (Section I Dell storage — 2TB G70 Pro installed with a hard split; Section II Roland P-6 / TE EP-40 data hooks removed and the WING USB vocal return path documented; Section III plugin manifest reconciled against the Plugin Boutique library, the October 21 ownership/wishlist updates, and Jeremy's November decisions — new owned entries, category corrections, Serum removed, a Reference/Educational category, the software wishlist replaced, the limitations-as-creative-constraints principle adopted, recovery map extended); Section 1.6 (Roland P-6 and TE EP-40 removed; SC16-I/O and cabling text updated; Neural DSP Mantra corrected to not-owned/planned); Section 1.9 (P-6 loop-dependency bullet removed); Open Flags (#6, #8, #10–#14 updated; #16–#22 added); new Section 1.9a (Hardware Wishlist). Sections 1.1, 1.2, 1.4, 1.5, and 1.8 are unchanged from v2.2. The exact SC16-I/O numbering freed by the P-6/EP-40 removal, the bass guitar's snake input, and several new-entry classifications are flagged, not resolved.
+>
+> **v2.2 revision note (October 2026, carried forward):** Supersedes v2.1. Only Section 1.7.III (the plugin/software manifest) and the Open Flags changed, reconciled against the October 2026 Definitive Plugin & Software Update: ownership gaps closed; deployment state recorded (Ableton Live installed on the Dell 7550, third-party plugin deployment not yet begun — ownership is tracked separately from installation/activation); Tritik Krush restored; FOCUS TIME, Scintillate, Retrospect, Gneiss (Free Tier), VRAC+, and Motion: Fractal (Full) resolved; Eventide Blackhole, Phase Fiasco KAZU, the Dan Mayo Everything Bundle, and Audiomodern Loopmix added as owned; UJAM Select 5 contents and MELLOW 2 resolved; hardware-bundled entitlements resolved as owned; Neural DSP Mantra and Darkglass Ultimate removed from the owned/committed lists (not owned); compact recovery map added. Open Flags #10–#13 updated, #14–#15 added. All physical hardware sections (1.1, 1.2, 1.4, 1.5, 1.6, 1.8, 1.9) are unchanged from v2.1.
 >
 > **v2.1 revision note (carried forward):** Supersedes v2.0. Only change from v2.0: Section 1.7.III (the plugin/VST manifest) has been rebuilt against a newly curated 102-title Plug In Matrix — ownership status corrected, ~35 previously-undocumented titles added, three items promoted from the wishlist to Owned (Baby Audio Atoms, United Plugins Relooper, BEATSURFING VRAC+), and several bundle-origin/naming discrepancies flagged for confirmation. See [[open-flags]] #13. All physical hardware sections (1.1, 1.2, 1.4, 1.5, 1.6, 1.8, 1.9) are unchanged from v2.0.
 >
@@ -714,23 +716,7 @@ This section establishes the terminal desktop synth station hardware components,
 
 ## II. Physical Analog-Output Hardware (Generators & Processors)
 
-### Roland P-6
-* **Hardware Type**: Creative Digital Sampler and Granular Processing Sound Design Hardware
-* **Physical Electronics**: Integrated DSP Sampling Core with onboard microphone hardware
-* **Physical I/O**: 3.5mm Stereo Mix Input/Output, 5-Pin TRS MIDI I/O, USB-C Data Port
-* **Ground Truth Path**: Audio outputs route through an inline 3.5mm isolator into the local transformer array
-* **Hardware Role**: Primary granular shredder, vocal micro-sampler, and mechanical rhythmic anchor mapped to MIDI Channel 04 responding to CC 74 (Filter Cutoff), CC 71 (Resonance), CC 7 (Volume), CC 10 (Pan), and CC 87 (Lo-Fi Switch)
-* **Power Hardware**: Local Internal Lithium-Ion Rechargeable Battery / 5VDC via USB hub connection
-* **Status**: Owned Physical Asset
-
-### Teenage Engineering EP-40 Riddim
-* **Hardware Type**: Fast-Transient Digital Micro-Sampler and Percussion Hardware Engine
-* **Physical Electronics**: Micro-Digital Sampling Processor with tactile mechanical switch buttons
-* **Physical I/O**: 3.5mm Sync In/Out, 3.5mm Stereo Mix In/Out, USB-C Data Port
-* **Ground Truth Path**: Output jack routes via an inline 3.5mm isolator directly into the local transformer matrix
-* **Hardware Role**: Fires volatile industrial drums, lo-fi percussive hits, and fast transient sample sequences
-* **Power Hardware**: Internal Battery Cells / 5VDC via USB hub distribution line
-* **Status**: Owned Physical Asset
+> **v2.3 note:** The **Roland P-6** and **Teenage Engineering EP-40 Riddim** have been **removed** from the Synth Bay (and from the rig) — both are no longer owned/part of the rig, per Jeremy (November 2026). Their SC16-I input / SC16-O output allocations and the cabling that served them are now unresolved — see Section V, Section VI, and [[open-flags]] #16. The MIDI Channel 04 / CC mapping that was recorded for the P-6 is retired with it.
 
 ### Telepathic Instruments ORC-1
 * **Hardware Type**: Chord-Generating Polyphonic Digital Synthesizer Hardware Engine
@@ -750,7 +736,7 @@ This section establishes the terminal desktop synth station hardware components,
 * **Power Hardware**: 12VDC External Hardware Transformer Adapter Block
 * **Status**: Owned Physical Asset
 
-> **v2.0 note:** Boss VE-22 (Advanced Vocal Multi-Effect Processor and Preamp) has been **removed** from the Synth Bay entirely. Vocal/gain processing has moved to software — BLEASS Vox (owned) and Neural DSP Mantra (committed pending purchase) — see [[01.7-workstation]]. SC16-I Inputs 9–10 are now open/unassigned as a result.
+> **v2.0 note:** Boss VE-22 (Advanced Vocal Multi-Effect Processor and Preamp) has been **removed** from the Synth Bay entirely. Vocal/gain processing has moved to software — BLEASS Vox (owned); Neural DSP Mantra is **not owned** and is a planned wishlist acquisition (revised in v2.3; earlier text called it "committed pending purchase") — see [[01.7-workstation]] and the vocal return path via the WING USB port. SC16-I Inputs 9–10 are now open/unassigned as a result.
 
 ## III. Physical Digital Hardware (Zero-Audio Controllers)
 
@@ -828,19 +814,24 @@ This section establishes the terminal desktop synth station hardware components,
 * **Status**: PENDING PURCHASE Requisition Target
 
 ## V. The Physical Matrix: Synth Bay Audio Routing (SC16-I & SC16-O)
-* **Inputs 01 - 08 Destination**: Handles P-6, EP-40, ORC-1, and KP3+ analog generators via short physical 1/4" TRS lines arriving directly from the output side of the ART T8 isolation transformers (if installed — see the Conditional ART T8 note in Section I above).
-* **Inputs 09 - 10 Destination**: 🚩 **OPEN / UNASSIGNED (v2.0)** — formerly captured the Boss VE-22 voice processor directly via balanced XLR, bypassing the T8. VE-22 removed; vocal processing moved to software (BLEASS Vox + Neural DSP Mantra — see [[01.7-workstation]]).
-* **Outputs 01 - 04 Destination**: Feeds back into local sampler and KP3+ line entry ports utilizing physical XLR-Female to RCA/3.5mm custom hardware breakout cords.
+* **Inputs 01 - 08 Destination**: Handles the ORC-1 and KP3+ analog generators (v2.3: the P-6 and EP-40 that formerly shared this block were removed; 🚩 which of these inputs they freed is **not recorded** — see [[open-flags]] #16, no renumbering assumed) via short physical 1/4" TRS lines arriving directly from the output side of the ART T8 isolation transformers (if installed — see the Conditional ART T8 note in Section I above).
+* **Inputs 09 - 10 Destination**: 🚩 **OPEN / UNASSIGNED (v2.0)** — formerly captured the Boss VE-22 voice processor directly via balanced XLR, bypassing the T8. VE-22 removed; vocal processing moved to software (BLEASS Vox owned; Neural DSP Mantra **not owned** — wishlist/planned — see [[01.7-workstation]]; vocal audio reaches the Dell via the WING USB port, not these inputs).
+* **Outputs 01 - 04 Destination**: Feeds back into the KP3+ line entry ports (v2.3: the P-6/EP-40 sampler entry ports it formerly also fed are gone; exact output numbering for the KP3+ is 🚩 not re-verified — [[open-flags]] #16)  utilizing physical XLR-Female to RCA/3.5mm custom hardware breakout cords.
 * **Outputs 05 - 06 Destination**: Drives the personal Behringer P2 ear system via a physical balanced XLR path passing through the Inline Attenuator hardware link. (v2.0: the prior "VE-22 monitor" destination has been dropped along with the VE-22 itself.)
 
 ## VI. Internal Physical Cabling Manifest (The Synth Node)
 * **Component Item**: Localized Table-Top Audio and Isolation Loom Array
 * **Hardware Type**: Special-Application Shielded Audio Breakout and Filtering Cable Stock
+* **v2.3 note**: The P-6 and EP-40 (3.5mm stereo devices) were removed; the 3.5mm lines and inline ground isolators below were bought for them. Quantities are unchanged and still owned, but which pieces are now spare vs. still in use (the ORC-1 also has a 3.5mm stereo output) is 🚩 **not recorded** — [[open-flags]] #16.
 * **Physical Elements**: 2x 3.5mm to Dual 1/4" TS lines (6ft); 2x 3.5mm inline ground isolators; 2x RCA to 1/4" TS lines (6ft); 1x RCA inline isolator; 1x 1/4" TRS to Dual TS breakout line (6ft)
-* **Ground Truth Path**: Interfaces the local physical chassis of the P-6, EP-40, ORC-1, and KP3+ directly with the local isolation transformer array (if installed — see ART T8 Conditional status)
+* **Ground Truth Path**: Interfaces the local physical chassis of the ORC-1 and KP3+ directly with the local isolation transformer array (if installed — see ART T8 Conditional status)
 * **Hardware Role**: Eliminates high-frequency USB ground noise spikes and forwards analog channels cleanly
 * **Power Hardware**: Fully passive component lines interacting with hub power grids
 * **Status**: 100% Owned Physical Cabling Component Infrastructure
+
+---
+
+*Hardware wants for this station (Gamechanger Audio Triplegraph, Entropy EM-4 / EM-HORN, Red Panda Tensor, etc.) are tracked as wishlist items, not owned gear — see [[01.9a-hardware-wishlist]].*
 
 
 ---
@@ -848,15 +839,16 @@ This section establishes the terminal desktop synth station hardware components,
 
 # 1.7 The Workstation ("The Commodore")
 
-This section establishes the definitive physical hardware infrastructure, data concentration nodes, power regulation paths, and virtual digital assets of the primary workstation. **Physical Nodes & Power confirmed unchanged in v2.2 — this revision only updates Section III, the plugin manifest.**
+This section establishes the definitive physical hardware infrastructure, data concentration nodes, power regulation paths, and virtual digital assets of the primary workstation. **v2.3 (November 2026):** Section I updated (Dell storage), Section II updated (Roland P-6 / TE EP-40 data hooks removed; WING USB vocal return path documented), and Section III (plugin manifest and wishlist) reconciled. All other physical nodes and power paths are unchanged from v2.2.
 
 ## I. Physical Workstation Nodes & Hardware Power Mapping
 
 ### Dell Precision 7550
 * **Hardware Type**: Central Host Performance Workstation Mobile Processing Node
-* **Physical Specifications**: Intel i7-10875H (8-Core) CPU, 32GB DDR4 RAM, NVIDIA Quadro T2000 GPU, 512GB NVMe SSD Storage
+* **Physical Specifications**: Intel i7-10875H (8-Core) CPU, 32GB DDR4 RAM, NVIDIA Quadro T2000 GPU, 512GB NVMe SSD (primary) + 2TB TeamGroup T-Force G70 Pro NVMe SSD (secondary, installed — new in v2.3)
 * **Physical I/O**: Dual Thunderbolt Ports, HDMI Output, 3x USB Type-A Ports
 * **Ground Truth Path**: Stationed centrally on the Command Table; physical power block runs down to the isolated Furman floor conditioner
+* **Storage Allocation ("Hard Split", new in v2.3)**: Primary 512GB SSD is reserved for Windows 11 Pro, the Ableton Live 12 host engine, and core VST plugin installation files. Secondary 2TB G70 Pro SSD is the master media vault — sample libraries and Ableton project files. The previously proposed external Thunderbolt SSD requisition is **cancelled** in favor of internal storage (removes a stage cable vulnerability). 🚩 See [[open-flags]] #12 (curated-install paths) — plugin content/library paths must be pointed at the 2TB drive per vendor during deployment.
 * **Hardware Role**: Master computing node running the live audio sequencer host, virtual synths, and automation scripts
 * **Power Hardware**: 180W/240W External Heavy Duty Power Brick running off 120VAC lines
 * **Status**: Owned Physical Asset
@@ -865,7 +857,7 @@ This section establishes the definitive physical hardware infrastructure, data c
 * **Hardware Type**: Data Concentration and Multi-Channel USB 3.2 Gen 2 Interface Hub Hardware
 * **Physical Construction**: Solid aluminum industrial rail chassis with independent physical power toggle switches
 * **Physical I/O**: 16x USB Type-A Downstream Ports / 1x USB Type-B Master Host Port
-* **Ground Truth Path**: Mounted to the upper table frame tier to receive all localized controller and sampler lines
+* **Ground Truth Path**: Mounted to the upper table frame tier to receive all localized controller lines (v2.3: the Roland P-6 and TE EP-40 samplers formerly docked here have been removed from the rig)
 * **Hardware Role**: Eliminates terminal data fragmentation and consolidates 100% of local MIDI control data
 * **Power Hardware**: Dedicated External 12VDC / 96W (8A) High-Current Switching Power Supply
 * **Status**: Owned Physical Asset
@@ -919,7 +911,8 @@ This section establishes the definitive physical hardware infrastructure, data c
 
 * **MIDI Control Line Pipeline**: The physical Morningstar MC6 Pro floor unit outputs data via physical USB into a local extender transmitter. A 25ft rugged, shielded Cat6 Ethernet cable runs across the physical stage floor to reach the U2EX60 Receiver at the table, terminating into a physical port on the Acasis hub.
 * **USB Audio Line Pipeline**: A physical USB/Thunderbolt cable outputs digital audio from the Dell Precision 7550 into a table extender transmitter. A 25ft rugged, shielded Cat6 line routes across the floor space to hit the receiver inside the 8U/10U Rack, terminating via physical USB Type-B straight into the Behringer WING's digital card.
-* **Roland P-6 / TE EP-40 Data Hooks**: Docked using physical short USB Type-C to Type-A cables straight into active ports on the Acasis table hub to facilitate internal battery tracking and sample data transfers.
+* ~~**Roland P-6 / TE EP-40 Data Hooks**~~ — **REMOVED in v2.3.** Both samplers are no longer part of the rig (see [[01.6-synth-bay]]). The two Acasis ports they occupied are free; no port assignment is recorded for them.
+* **Vocal Return Path (WING USB) — new in v2.3**: The vocal transducer (Phone Receiver Microphone) reaches the Dell Precision 7550 **exclusively through the Behringer WING Rack's USB Audio Port** (see [[01.5-anchor-rack]]): Snake Input 16 → WING → USB audio to the Dell → software vocal chain (BLEASS Vox now; Neural DSP Mantra is not owned — wishlist — only if acquired) → back to the WING over the same USB link. No other audio interface is part of the Ghost Pipes performance path (a Focusrite Scarlett 2i2 exists only in Jeremy's home studio and is out of scope for this Codex). 🚩 The WING Rack is still PENDING PURCHASE, the U2EX60 audio extender is PENDING PURCHASE, and USB channel allocation and round-trip latency over the 25ft Cat6 extension are **unverified** — see [[open-flags]] #18.
 * **Arturia KeyLab MkII 61 Data Hook**: Hooked using a physical USB Type-B to Type-A cable running straight into an active port on the Acasis data concentration hub. *(v2.0: replaces the prior "Arturia KeyLab / Akai Mini" line — the Akai MPK mini has been removed from the rig.)*
 * **Novation Launchkey / Novation Launch Control XL Mk3 Data Hooks**: Tethered using short physical USB Type-C to Type-A cables running straight into active ports on the Acasis data concentration hub. *(v2.0: replaces the prior "Novation Launchkey / Launchpad" line — the Launchpad X has been removed from the rig.)*
 * **Native Instruments Maschine Data Hook**: Hooked using a physical USB cable running straight into an active port on the Acasis data concentration hub. *(v2.0: new)*
@@ -930,6 +923,8 @@ This section establishes the definitive physical hardware infrastructure, data c
 This section registers the non-physical software assets running on the **Physical Workstation** processor core. The operating system is locked to Windows 11 Pro. The system power plan is set to "Ultimate Performance" with "USB Selective Suspend" disabled to safeguard against physical hardware link disconnections.
 
 **v2.2 note (October 2026):** Reconciled against the October 2026 Definitive Plugin & Software Update (ownership audit). Ownership gaps from v2.1 are closed, the "downloaded / pending" group is resolved into the functional categories below, Tritik Krush is restored, Neural DSP Mantra and Darkglass Ultimate are removed from the owned/committed lists (not owned — see [[open-flags]] #14), and the wishlist is cleaned up. Entries marked *new in v2.2* carry only what the audit records (maker, provenance, and a role where the audit gave one); fuller descriptions get filled in as they are verified. Categories are unchanged from the "Ghost Pipes Personality Map" function-based framing, with a few added for newly documented items.
+
+**v2.3 note (November 2026):** Reconciled against the Plugin Boutique Owned Library, the October 21 Ownership Update and Workflow Wishlist, the Plugin Boutique install/source catalogs, and Jeremy's November decisions. New owned entries are **Owned / Acquired only — not installed, not activated, not selected**. Serum is removed from the Codex entirely. The wishlist is replaced (see Master Wishlist below). A Reference / Educational category is added. Entries marked *new in v2.3* carry only what the sources record; catalog-reported roles are source-reported, not independently verified. Neural DSP Mantra and Darkglass Ultimate remain **not owned** but are now confirmed planned wishlist items.
 
 **v2.1 note (carried forward):** Rebuilt against Jeremy's curated Plug In Matrix (102 titles). Each entry carries a **location/provenance tag** — see the legend below.
 
@@ -955,7 +950,7 @@ Do not infer installation from: ownership, a Plugin Boutique library entry, an i
 * `[FREE]` — intentionally acquired free plugin
 * `[DIRECT]` — direct vendor purchase (Gumroad, Lemon Squeezy, vendor store)
 
-*(Native Access 2 and the UJAM Setup installer are excluded from this manifest — they are plugin manager/installer apps, not plugins. A recovery map for these ecosystems is at the end of this section. No license keys, serials, or account details are recorded in the Codex.)*
+*(Native Access 2, the UJAM Setup installer, The Crow Hill App, and the Plugin Boutique App are excluded from this manifest — they are plugin manager/installer apps, not plugins. A recovery map for these ecosystems is at the end of this section. No license keys, serials, or account details are recorded in the Codex.)*
 
 ### DAW / Core Environment (Owned)
 
@@ -979,10 +974,12 @@ Do not infer installation from: ownership, a Plugin Boutique library entry, an i
 * **Soundiron Crystal** `[DRIVE]` — granular cinematic texture generator — confirmed on NI/NKS order
 * **Heavyocity Symphonic Destruction** — cinematic/acoustic source — new in v2.2
 * **Crow Hill Pocket Strings** `[FREE]` — strings library, The Crow Hill Company — $0 acquisition confirmed
-* **AudioThing Organetta** `[PIB]` — character keyboard (vintage reed organ emulation)
+* **AudioThing Organetta** `[PIB]` — character keyboard (vintage reed organ emulation) — maker confirmed AudioThing by Jeremy (an ownership list had attributed it to Klevgrand)
+* **Klevgrand Speldosa** `[PIB]` — music-box synthesizer — new in v2.3
+* **AudioThing Materia** `[PIB]` — synthesizer; exact role unverified — new in v2.3
 * **AudioThing Noises** `[PIB]` — texture/noise source
 * **Thenatan Tape Piano 1** `[PIB]` — lo-fi piano source
-* **Evolve Alloy Lite** `[PIB]` — ownership confirmed via the Plugin Boutique library; maker/full role description still unconfirmed 🚩 see [[open-flags]] #11
+* **Evolve Alloy Lite** `[PIB]` — ownership confirmed via the Plugin Boutique library; catalog reports maker as Excite Audio and category as instrument (source-reported, unverified); exact functional role still unconfirmed 🚩 see [[open-flags]] #11. Lite tier — state the limit, do not treat as full product
 * **UVI Model D** `[HARDWARE TIED]` — high-fidelity concert grand piano emulation — hardware-bundled entitlement; ownership resolved in v2.2
 * **Novation Play** `[HARDWARE TIED]` — digital groovebox / software sequencing engine — confirmed bundled with Novation Launchkey 25 mk4
 * **Ample Guitar M Lite** `[PIB]` — sampled acoustic guitar instrument (free/Lite tier)
@@ -1024,6 +1021,7 @@ Part of the distinctive Ghost Pipes software center (see Curation Guidance below
 * **UJAM SOLID 2** — new in v2.2
 * **UJAM Beatmaker VICE** — new in v2.2
 * **Klevgrand Slammer** `[HARDWARE TIED]` — multi-sampled drum software optimized for aggressive acoustic instrument tracking — confirmed bundled with Novation Launchkey 25 mk4
+* **Klevgrand Skaka** `[PIB]` — percussion synthesizer — new in v2.3
 * **Marco Polo Drums** `[PIB]` — character/cinematic groove drummer
 * **Lineage Percussion** `[DRIVE]` — percussion library/instrument 🚩 maker and exact role unconfirmed, see [[open-flags]] #13
 * **Drumbo Jr.** `[DRIVE]` — drum tool 🚩 maker and exact role unconfirmed, see [[open-flags]] #13
@@ -1057,7 +1055,7 @@ Bass personalities, not drums — kept separate from the Drums / Rhythm bucket.
 * **TugGlicento V3** `[DIRECT]` — 2Rule / Tuğrul Akyüz; Gumroad purchase confirmed
 * **TugPhonon** `[DIRECT]` — 2Rule / Tuğrul Akyüz; Gumroad purchase confirmed
 
-**FOCUS TIME — detail.** Load a sample, draw movement on a tempo-synced timeline, and apply the same curve gesture across twelve stackable engines: Warp, Stretch (Paulstretch-style, 2x–500x), Formant, Repeat, Tape, Delay, Scrape, Vowel, Freq Shift, Spring, LFO, and Harmonic (16-partial additive resonator). Master Filter and Volume curves plus a global Spread/Motion macro. Routing: Series, Parallel (automatic Haas de-phasing), Bed + Series, and **Loop Sends** (tabs act as wet sends around a shared loop — especially useful for drum-loop manipulation). MIDI play or Standalone Play; presets recall sample paths. **Ghost Pipes role (★★★★★ core):** a major physical-world/sample transformation instrument, not a utility — Tascam X8 field recordings, contact/geophone-type recordings, acoustic instrument captures, percussion, environmental textures, and loops that need to become playable/evolving instruments.
+**FOCUS TIME — detail.** Load a sample, draw movement on a tempo-synced timeline, and apply the same curve gesture across twelve stackable engines: Warp, Stretch (Paulstretch-style, 2x–500x), Formant, Repeat, Tape, Delay, Scrape, Vowel, Freq Shift, Spring, LFO, and Harmonic (16-partial additive resonator). Master Filter and Volume curves plus a global Spread/Motion macro. Routing: Series, Parallel (automatic Haas de-phasing), Bed + Series, and **Loop Sends** (tabs act as wet sends around a shared loop — especially useful for drum-loop manipulation). MIDI play or Standalone Play; presets recall sample paths. **Ghost Pipes role (★★★★★ core):** a major physical-world/sample transformation instrument, not a utility — field recordings (a Tascam Portacapture X8 field recorder is wishlist hardware — see [[01.9a-hardware-wishlist]]), contact/geophone-type recordings (an LOM Geofón is wishlist hardware, purchase state unverified), acoustic instrument captures, percussion, environmental textures, and loops that need to become playable/evolving instruments.
 
 **Gneiss — detail.** Resonant prefilters, Moog-style ladder stage, nonlinear/chaotic Break behavior, morphing parameter field, RAND/MUTATE, MIDI CC mapping, MIDI-note cutoff/resonator control, and a customizable USER performance page (from the supplied manual). **Ghost Pipes role:** expressive continuous-control processing — especially suited to Touché-style mapping, percussion, and physical-world source material.
 
@@ -1081,18 +1079,21 @@ Bass personalities, not drums — kept separate from the Drums / Rhythm bucket.
 * **Kilohearts Essentials** `[PIB]` — free multi-effect bundle
 * **Blue Cat's Freeware Plug-ins Pack II (Bundle)** `[PIB]` — freeware utility/FX bundle
 * **Baby Audio Magic Switch** `[PIB]` — "vibe"/character utility effect
-* **BEATSURFING VRAC+** `[PIB]` — performance/sequencing effect — owned. The product is **VRAC+**; no separate "VRAC" entry is carried unless evidence of a separate entitlement appears
-* **Haze** (Lunacy) `[PIB]` — maker resolved in v2.2; function not recorded by the audit 🚩 see [[open-flags]] #13
+* **Haze** (Lunacy) `[PIB]` — maker resolved in v2.2; catalog reports distortion / multi-FX (source-reported, unverified) 🚩 see [[open-flags]] #13
 * **Safari Audio Time Machine** `[DIRECT]` — direct Safari Audio purchase confirmed — new in v2.2
-* **Double Freak** `[FREE]` — Safari Pedals; function not recorded by the audit — new in v2.2
+* **Double Freak** `[FREE]` — Safari Audio (confirmed one developer; earlier "Safari Pedals" naming retired in v2.3); saturation / distortion / preamp-style processing (source-reported from the local-downloads inventory) — new in v2.2
 
 ### General FX / Collections (Owned) — new category in v2.2
 
 * **Guitar Rig 7 LE** — new in v2.2
-* **UJAM NEO / Finisher** — where represented by the confirmed Plugin Boutique library — new in v2.2
+* **UJAM NEO (Finisher)** — as listed in the Plugin Boutique ownership record; likely a Finisher NEO product distinct from Finisher FLUXX (Select 5) — exact product name unconfirmed 🚩 see [[open-flags]] #19 — new in v2.2
 * **Xynth Audio LePhonk** — new in v2.2
 * **United Plugins Bassment Core** — new in v2.2
 * **W.A. Production / MeldaProduction / United Plugins gift bundle** — new in v2.2
+* **W.A. Production KSHMR Essentials Kick** `[PIB]` — role unverified 🚩 see [[open-flags]] #19 — new in v2.3
+* **Yurt Rock Decade** — owned; format and role unverified 🚩 see [[open-flags]] #19 — new in v2.3
+* **Subsocial Forever** — owned; developer, format, and role unrecorded 🚩 see [[open-flags]] #19 — new in v2.3
+* **Detunicorn** — owned; developer, format, and role unrecorded 🚩 see [[open-flags]] #19 — new in v2.3
 
 ### Saturation / Character (Owned)
 
@@ -1108,7 +1109,7 @@ Bass personalities, not drums — kept separate from the Drums / Rhythm bucket.
 
 ### Dynamics / Mixing (Owned)
 
-* **Empirical Labs EL8 Distressor Compressor** `[HARDWARE TIED]` — (Universal Audio) — character compression — hardware-bundled entitlement; ownership resolved in v2.2
+* **Empirical Labs EL8 Distressor Compressor** `[HARDWARE TIED]` `[PIB]` — (Universal Audio) — character compression — hardware-bundled entitlement (provenance, ownership resolved in v2.2); also listed in the Plugin Boutique library (access/redemption location). Source-reported requirement: UA Connect plus an iLok asset
 * **IK Multimedia Black 76** `[PIB]` — FET compression
 * **Oxford Inflator** `[PIB]` — (Sonnox) — loudness / density
 * **Sonible learn:EQ** `[PIB]` — intelligent EQ
@@ -1133,8 +1134,8 @@ Bass personalities, not drums — kept separate from the Drums / Rhythm bucket.
 * **10 Phantom Rooms MR Bundle** `[DRIVE]` — (Native Instruments) — cinematic environments
 * **Eventide Blackhole** `[PIB]` — impossible space reverb — owned (confirmed Plugin Boutique purchase; moved from Master Wishlist in v2.2)
 * **Klevgrand R0verb** `[HARDWARE TIED]` — creative multi-delay reverb — confirmed bundled with Novation Launchkey 25 mk4
-* **ZAK Sound Deep Waters** `[PIB]` — ambient reverb
-* **Audified ToneKnob Stargazer** `[PIB]` — character reverb
+* **ZAK Sound Deep Waters** `[PIB]` — ambient reverb 🚩 catalog lists it as an ambient acoustic instrument; category unconfirmed, see [[open-flags]] #19
+* **Audified ToneKnob Stargazer** `[PIB]` — character reverb 🚩 catalog lists it as multi-FX; category unconfirmed, see [[open-flags]] #19
 * **Smartelectronix Ambience** `[PIB]` — freeware reverb
 * **Exponential Audio R4 Reverb** — new in v2.2
 * **KSHMR Reverb** — new in v2.2
@@ -1145,8 +1146,9 @@ Bass personalities, not drums — kept separate from the Drums / Rhythm bucket.
 * **Waves Silk Vocal** — new in v2.2
 * **Antares Auto-Tune Access** — new in v2.2
 * **Soundtoys MicroShift** — new in v2.2
+* **Celemony Melodyne 5 Essential** `[PIB]` — pitch correction / vocal editing — owned (confirmed by Jeremy, November 2026); not installed — new in v2.3
 
-*Neural DSP Mantra is **not owned** (removed from the committed-purchase list in v2.2) — see "Not Confirmed Owned" below and [[open-flags]] #14. MNTRA Instruments FLTRS-LE (Filters, below) and relevant AudioThing / Output processors also serve vocal work.*
+*Neural DSP Mantra is **not owned**. It is a confirmed **planned wishlist acquisition** and the intended primary vocal-processing environment, but not deployed — see "Not Confirmed Owned" and the Master Wishlist below, and [[open-flags]] #14. Until then the owned vocal chain is BLEASS Vox (plus Melodyne 5 Essential, Waves Silk Vocal, Auto-Tune Access, MicroShift), reached through the WING USB return path (see Section II). MNTRA Instruments FLTRS-LE (Filters, below) and relevant AudioThing / Output processors also serve vocal work.*
 
 ### Filters / Modulation / Motion (Owned)
 
@@ -1158,6 +1160,7 @@ Bass personalities, not drums — kept separate from the Drums / Rhythm bucket.
 * **Excite Audio Motion: Dimension** — new in v2.2
 * **AudioThing Filterjam** `[PIB]` — filter-focused effect
 * **MNTRA Instruments FLTRS-LE** `[PIB]` — filter plugin (Lite edition)
+* **Roland Juno-60 Chorus** `[PIB]` — chorus emulation; redeemed through Roland Cloud — new in v2.3
 
 *(See also Gneiss Free Tier under Ghost / Transformation, and Valhalla Space Modulator / Freq Echo under Effects / Sound Design.)*
 
@@ -1173,8 +1176,8 @@ Bass personalities, not drums — kept separate from the Drums / Rhythm bucket.
 * **Loopcloud** `[HARDWARE TIED]` — cloud-based sample manager and rhythmic loop sequencer — hardware-bundled entitlement; ownership resolved in v2.2
 * **Audiomodern OPX** `[HARDWARE TIED]` — sampler / sound source — hardware-bundled entitlement; ownership resolved in v2.2
 * **Audiomodern Loopmix** `[PIB]` — loop/sample playback tool — confirmed on Plugin Boutique invoice
-* **Loopmasters Daft Funk 3** `[PIB]` — house instrument
-* **Ueberschall Downtempo Beats** `[PIB]` — groove source
+* **BEATSURFING VRAC+** `[PIB]` — drum machine / sampler with performance/sequencing behavior — owned. **VRAC+ is the paid full version of VRAC**; the free VRAC tier is the same product line, so there is **one entry**, not two (clarified by Jeremy, November 2026; the catalog's separate "VRAC" free listing and the ownership list's "VRAC" are not a separate product). Moved here from Effects / Sound Design in v2.3 (catalog classifies it as a drum machine)
+* **Ueberschall Downtempo Beats** `[PIB]` — groove source (soundbank; requires the Elastik 3 Player — source-reported)
 * **United Plugins Relooper** `[PIB]` — rhythmic loop/glitch tool — owned (moved from Master Wishlist in v2.1)
 
 *(FOCUS TIME is also a loop/sample manipulation tool — see Ghost / Transformation.)*
@@ -1188,8 +1191,11 @@ Bass personalities, not drums — kept separate from the Drums / Rhythm bucket.
 * **BEATSURFING Beatfader** — new in v2.2
 * **W.A. Production Audio AI Tools** — new in v2.2
 * **Excite Audio VISION 4D** — new in v2.2
+* **W.A. Production InstaComposer 4** `[PIB]` — MIDI composition / idea generator; owned (Jeremy acquired IC4; InstaComposer 3 was never confirmed owned and is not carried) — new in v2.3
+* **Yurt Rock Pick Pocket** — owned; format (plugin, Max for Live device, or Maschine content) and role unverified 🚩 see [[open-flags]] #19 — new in v2.3
+* **Yurt Rock Dr. Fill** — owned; format and role unverified 🚩 see [[open-flags]] #19 — new in v2.3
 
-Additional sequencing/generative behavior already exists in FOCUS TIME, Pathfinder, Chippo, and Ableton / Max for Live. Consider this existing depth before purchasing further MIDI-composition tools (e.g. InstaComposer 3, Loop Engine 3).
+Additional sequencing/generative behavior already exists in InstaComposer 4, Pick Pocket, Dr. Fill, Maschine, FOCUS TIME, Pathfinder, Chippo, and Ableton / Max for Live. Consider this existing depth before purchasing further MIDI-composition tools; a third-party Live 12 MIDI-tool investigation is tracked as a workflow investigation, not a purchase (see Master Wishlist and [[open-flags]] #21).
 
 ### Soundware / Expansions / Content (Owned) — new category in v2.2
 
@@ -1201,12 +1207,20 @@ Content and expansions — tracked as soundware, not as independent plugin instr
 * Gravitation Atmospheric Soundscapes 3 — Loopmasters
 * Quantum Summer — Savant Audio Labs / Producer Loops
 * Sychronicity — Producer Loops
-* Serum Expansion Pack: Hype
 * MNTRA Sound Sculpture Bundle
-* Safari Soul Drums Sample Pack
-* (Dan Mayo Everything Bundle content — see Drums / Rhythm Personalities; Loopmasters Daft Funk 3 and Ueberschall Downtempo Beats — see Loop / Sample Tools)
+* Safari Soul Drums Sample Pack (Safari Audio)
+* Loopmasters Daft Funk 3 — sample pack (ZIP/WAV), moved here from Loop / Sample Tools in v2.3 (catalog-reported)
+* Yurt Rock Maschine Artist Bundle — likely Maschine content; verify — new in v2.3
+* (Dan Mayo Everything Bundle content — see Drums / Rhythm Personalities; Ueberschall Downtempo Beats — see Loop / Sample Tools)
 
-### Curation Guidance (v2.2)
+### Reference / Educational (Owned) — new category in v2.3
+
+Owned non-plugin reference and educational material. **Not plugins, instruments, or effects — do not count in plugin totals.**
+
+* **Mastering.com Mixing & Mastering Cheat Sheet Binder** — reference material
+* **Mastering.com Audio Plugin & Music Production Guide** — eBook
+
+### Curation Guidance (v2.3)
 
 The October audit shows Ghost Pipes has no meaningful gaps in ordinary plugin categories. The distinctive software center is:
 
@@ -1216,7 +1230,9 @@ Key tools in that chain: FOCUS TIME, Gneiss, Scintillate, Retrospect, Motion: Fr
 
 **Purchasing rule going forward:** new software must answer — *can this create a meaningful interaction, performance behavior, or sonic result the current Ghost Pipes library cannot reasonably produce?* "Another good synth / reverb / distortion / drum machine" is not sufficient. Favor unique interaction models, physical/acoustic transformation, expressive controller mapping, live reliability, deterministic recall, and low performance-time cognitive load. Front-load complexity into programming.
 
-### Recovery / Access Map (v2.2)
+**Limitations as creative constraints (adopted v2.3).** Sometimes limitations draw creativity. Look at a limitation as a possible positive before dismissing a product or idea outright — ask whether the constraint could produce a distinctive interaction, sound, workflow, or performance behavior an unconstrained tool would not. **Always flag the limitation if that path is taken**: state it in the recommendation and in the item's Codex entry (description or [[open-flags]]); never adopt a limitation silently. Guardrails: this does not lower the purchasing rule above (it widens how a candidate is evaluated, not the bar it must clear); it does not override live-reliability requirements (deterministic recall, low performance-time cognitive load, no dependence on internet access during performance); and a flagged limitation is **not a purchase approval** — wishlist items stay sale-triggered and need fresh evaluation. Where it applies now: Lite / LE / Elements / Play / free-tier entries (Guitar Rig 7 LE, Ample Guitar M Lite, FLTRS-LE, Neutron 4 Elements, Ozone 11 Elements, Mesa Lite, Evolve Alloy Lite, StereoSavage 2 Elements, Analog Lab Play) carry tier limits that should be stated, not treated as silently incomplete.
+
+### Recovery / Access Map (v2.3)
 
 For workstation rebuilds and license recovery. **The live rig must never depend on internet access to these services during performance.** No keys, serials, or credentials are recorded here.
 
@@ -1232,7 +1248,7 @@ For workstation rebuilds and license recovery. **The live rig must never depend 
 | Crow Hill | Crow Hill App → account → Pocket Strings |
 | 2Rule / TUG | Gumroad Library/account |
 | Phase Fiasco | Lemon Squeezy receipt/order entitlement |
-| Safari Audio | Safari Audio user area + serial/license where applicable |
+| Safari Audio | Safari Audio user area + serial/license where applicable (one developer — the "Safari Pedals" naming is retired) |
 | Valhalla free plugins | Archived installers and/or official Valhalla free-plugin downloads |
 | Tritik Krush | Archived installer and Tritik source |
 | Gneiss | Archived Free Tier package; Hvoya Audio |
@@ -1240,43 +1256,90 @@ For workstation rebuilds and license recovery. **The live rig must never depend 
 | Scintillate | Sweet Audio source |
 | Retrospect | Conceptual Machines source / archived free download |
 | Other intentional free plugins | Local installer archive plus verified developer/source metadata |
+| Roland *(source-reported)* | Roland Cloud Manager; account key redemption (Juno-60 Chorus) |
+| XLN Audio *(source-reported)* | XLN Online Installer; account registration (RC-20) |
+| Output *(source-reported)* | Output Hub; account serial registration (FX Bundle) |
+| Universal Audio *(source-reported)* | UA Connect; UAD account redemption plus iLok asset (ATR-102, EL8; verify LA-2A, which the catalog does not cover) |
+| iLok-portal vendors *(source-reported)* | Moog (Mariana, MF-109S), Eventide (Blackhole), Soundtoys (Crystallizer), Sonnox (Oxford Inflator): redeem via vendor portal to an iLok ID / machine license. **Chosen approach (Jeremy, November 2026): machine licenses on The Commodore, not a physical iLok key** — offline operation and activation count to be verified before deployment ([[open-flags]] #20) |
+| Plugin Alliance *(source-reported)* | PA Installation Manager (HG-2) |
+| IK Multimedia *(source-reported)* | IK Product Manager (Black 76) |
+| Celemony *(source-reported)* | Celemony license portal (Melodyne 5 Essential) |
+| Serato *(source-reported)* | Serato app and portal (Hex FX) |
+| Ueberschall *(source-reported)* | Elastik 3 Player and portal (Downtempo Beats) |
+| AudioThing *(source-reported)* | audiothing.net account; offline `.atl` license files (Materia, Speakers, Fog Convolver 2, Things, Noises, Organetta, Filterjam) |
+| United Plugins *(source-reported)* | `.gkr` license file or serial (Bassment Core, Relooper) |
+| Native Instruments (additions) *(source-reported)* | Native Access serial: Reaktor Synthesizer Bundle, FM8, Marco Polo, Roux, FOUNDATIONS ×2 (Kontakt Player) |
+| Inline-serial vendors *(source-reported)* | Klevgrand, Excite Audio, W.A. Production, Baby Audio, BEATSURFING, Audiomodern, Denise Audio, ALM / Busy Circuits, Minimal Audio, Safari Audio, sonible, ZAK Sound, Thenatan, Audified, GForce, BLEASS, Audio Blast, Plugin Boutique (DriveLE, StereoSavage): serial entry in the plugin; serials stay in the vendor or Plugin Boutique account |
+| Free-product accounts *(source-reported)* | Bitwig, Steinberg (Download Assistant), Tracktion, iZotope portal, Kilohearts installer, Cherry Audio in-app login, MeldaProduction manager, u-he (name plus serial) |
 
-### Not Confirmed Owned (v2.2)
+*Rows marked source-reported come from the Plugin Boutique install/source catalogs (vendor claims, unverified). Coverage gap: the catalog has no entry for many owned Plugin Boutique titles (for example LA-2A, Neutron 4 Elements, Ozone 11 Elements, Auto-Tune Access, Silk Vocal, Guitar Rig 7 LE, Analog Lab Play, Drive Mod, MicroShift), so this table is not complete. Glitchmachines products are purchased from the vendor's own website, not Plugin Boutique (Jeremy, November 2026) — account recovery for any future Glitchmachines purchase is the Glitchmachines site.*
 
-Do **not** promote these into the owned inventory without new purchase/account evidence — and do not infer ownership from prior discussion, sale pricing, marketing emails, cart activity, or wishlist status. Appearing here does not by itself mean an item is on the wishlist.
+### Not Confirmed Owned (v2.3)
 
-* **Neural DSP Mantra** — previously logged as "Pending Purchase, committed"; **not owned** (see [[open-flags]] #14)
-* **Neural DSP Darkglass Ultimate** — previously logged as "Pending Purchase, committed"; **not owned**
-* Eventide **H3000 Factory Mk II** — *(Blackhole is confirmed owned; H3000 Factory Mk II is not)*
+Do **not** promote these into the owned inventory without new purchase/account evidence — and do not infer ownership from prior discussion, sale pricing, marketing emails, cart activity, or wishlist status. Every item here is a **Wishlist / Candidate** (see Master Wishlist below); nothing here is owned, installed, or deployed.
+
+* **Neural DSP Mantra** — **not owned**; confirmed planned wishlist acquisition (see [[open-flags]] #14)
+* **Neural DSP Darkglass Ultimate** — **not owned**; confirmed planned wishlist acquisition
+* Expressive E **Soliste Suite**
 * Expressive E **Noisy 2**
-* Expressive E **Soliste**
+* **Serato Sample**
+* Eventide **H3000 Factory Mk II** — *(Blackhole is confirmed owned; H3000 Factory Mk II is not)*
+* MNTRA **El Jaguar**
+* Applied Acoustics Systems **Chromaphone 3**
+* Glitchmachines **Cataract 2**
 * Glitchmachines **Palindrome 2**
 * Glitchmachines **Tactic 2**
-* Safari Pedals **MEAW Chain**
-* **Serato Sample**
-* MNTRA **El Jaguar**
-* W.A. Production **InstaComposer 3**
-* W.A. Production **Loop Engine 3**
+* Blue Cat Audio **PatchWork**
+* DDMF **PluginDoctor**
+* Safari Audio **MEAW Assist**
+* Safari Audio **MEAW Chain** — no longer wanted unless bundled with MEAW Assist
 
 ### Master Wishlist (Considering / Not Yet Purchased)
 
-Per Jeremy's "most up to date wantlist" (superseding all prior wishlist entries). **v2.2: Eventide Blackhole moved to Owned above — removed from this list.** (Baby Audio Atoms, United Plugins Relooper, and BEATSURFING VRAC+ moved in v2.1; KAZU, the Dan Mayo Everything Bundle, the Motion: Fractal Full upgrade, Glitchmachines Fracture/Hysteresis, and Tritik Krush are likewise owned and do not belong on any candidate list.)
+**Replaced in v2.3** by Jeremy's October 21, 2026 Plugin & Workflow Wishlist as amended by his November decisions. Nothing on this list is owned, installed, activated, or selected. Hardware wants live in [[01.9a-hardware-wishlist]].
 
-1. Soundtoys Little AlterBoy — vocal pitch/character processor
-2. MNTRA Instruments El Jaguar — world/ethnic instrument *(a different company from Neural DSP — coincidental name similarity to "Mantra," kept as a distinct item; not owned)*
-3. Eventide H3000 Factory Mk II — classic Eventide transformation *(not owned)*
-4. Baby Audio Complete Bundle — 🚩 now that Atoms is independently owned, confirm whether this still stands as-is or should be re-scoped, see [[open-flags]] #13
-5. Expressive E Noisy 2 — feedback-loaded soft clipper
-6. AudioThing Magical Toy Keyboard
-7. AudioThing Toy Bars
-8. AudioThing Wood
-9. Devious Machines Infiltrator 2
-10. Aberrant DSP Complete Bundle
-11. Cableguys ShaperBox 3 Bundle
+**Governance rule.** The software wishlist is not a list of interesting plugins Jeremy might someday enjoy. A new item normally enters only if one or more is true: (1) a real Ghost Pipes workflow problem has been identified; (2) owned software cannot reasonably solve it; (3) it provides a genuinely distinctive performance interaction; (4) it lets an existing physical controller or instrument do something meaningfully new; (5) it substantially reduces programming or performance-time cognitive load; (6) it provides a unique sonic capability aligned with the Ghost Pipes identity; (7) deployment/testing reveals a concrete missing capability. **A steep discount alone is not sufficient reason** (this resolves the October 21 document's internal tension between its "favorable sale" and "discount alone is not enough" statements in favor of the latter). The limitations-as-constraints principle above applies to evaluation, and any limitation adopted must be flagged.
 
-*Dropped from the wishlist in v2.0 (not on the current wantlist): FM8 (turned out to already be owned, not dropped after all), Serum Expansion Pack: Hype, UJAM BM Nemesis, UJAM BM Void, Madrona Labs Kaivo, Minimal Audio Rift, Detroit Drums, and the standalone Baby Audio Atoms / Transit 2 entries (folded into the Complete Bundle, then Atoms separately confirmed owned in v2.1 — see above).*
+**Documentation and workflow hierarchy.** Ghost Pipes Codex → AI reasoning/architecture → Ableton/workflow tools → plugins and hardware. This is a *documentation and workflow* order, **not** an authority order over physical routing: the Ground Truth Directive stands — physical hardware routing is defined before any software logic. Plugin managers, AI assistants, chain builders and recommendation systems must not become competing sources of truth. ChatGPT is a read-only architecture/problem-solving partner; Claude is the authorized implementation agent for repository changes.
 
-*Neural DSP Mantra and Neural DSP Darkglass Ultimate were previously tracked as committed purchases. As of v2.2 they are **not owned** and appear under "Not Confirmed Owned" above; whether either remains a planned purchase is not recorded.*
+**Priority / defined system roles** (all Wishlist / Candidate — none owned; all remain sale-triggered)
+
+1. **Neural DSP Mantra** — planned primary vocal-processing environment for recording and live performance (a consolidated vocal-processing architecture, not another creative vocal effect). Highest-priority software want. Not deployed. Physical path: WING USB return path (see Section II) — 🚩 [[open-flags]] #18.
+2. **Expressive E Soliste Suite** — expressive physically modeled bowed-string performance system (violin, viola, cello, double bass; numeric model labels deliberately not recorded until verified). Rationale is real-time expressive performance, physical-modeling architecture, MPE, and dedicated mapping for the owned **Touché SE**. Priority above Noisy 2 is intentional (Jeremy, November 2026); the earlier "never pay full price" rule still applies.
+3. **Expressive E Noisy 2** — expressive instrument chosen for its interaction model with Touché SE, not as another conventional synth. Prior sale reference ≈ $89.99.
+4. **Serato Sample** — rapid sample discovery, chopping, manipulation. Evaluate during Commodore deployment against Ableton Simpler / Sampler, Maschine, and existing sampling tools; buy only if meaningfully faster or more playable (more relevant now that standalone sampling hardware has been removed).
+5. **Eventide H3000 Factory Mk II** — character multi-FX / pitch / delay / modulation transformation; not a missing basic effect. Sale/opportunity purchase.
+6. **MNTRA Instruments El Jaguar** — organic/world/experimental expressive instrument. *(A different company from Neural DSP — coincidental name similarity to "Mantra".)* Prefer sale pricing.
+7. **Neural DSP Darkglass Ultimate** — dedicated software bass-processing architecture. Intended role (Jeremy, November 2026): **bass guitar primarily** (played by the band's bass player, via XLR from an amp or line-in), with the workflow also covering virtual bass and synth bass. 🚩 The physical bass input is not yet assigned ([[open-flags]] #17) and the exact product name ("Ultimate") has not been verified against Neural DSP's catalog ([[open-flags]] #14).
+
+**Lower priority / opportunity candidates** — not identified gaps; purchase only if deployment/testing shows a meaningful use or a sale makes experimentation worthwhile *and* the governance rule above is met:
+
+* **Applied Acoustics Systems Chromaphone 3** — physical-modeling percussion/resonator; evaluate redundancy against Atoms, KAZU, Tomofon, and future Soliste / Noisy 2.
+* **Glitchmachines Cataract 2** — opportunity candidate (reversed from the October 7 "skip"; decision confirmed by Jeremy). 🚩 Overlap with Palindrome / Tactic / existing transformation tools — flagged trade-off.
+* **Glitchmachines Palindrome 2** — price trigger ≤ $20 (ideal $10–15); a $39 price = pass.
+* **Glitchmachines Tactic 2** — demo first or deep sale; workflow must stay fast and intuitive.
+* *All Glitchmachines purchases are made directly from the Glitchmachines website, not through Plugin Boutique.*
+
+**Workflow / infrastructure software** (help manage, understand, audition, and deploy the arsenal)
+
+* **Blue Cat Audio PatchWork** — vendor-neutral host, chain builder, and audition environment, ahead of formalizing ideas as Ableton performance racks. An execution/audition environment — **never the source of truth**.
+* **DDMF PluginDoctor** — plugin and chain analysis (an analysis tool, not a recommendation engine).
+* **Safari Audio MEAW Assist** — secondary advisory production/mixing assistant, preferred over MEAW Chain. Must not replace the Codex as the knowledge layer. MEAW Chain is no longer wanted unless bundled. 🚩 The MEAW Chain dismissal was partly limitation-based (limited auto chain-building) — recorded here as a flagged trade-off under the limitations principle.
+
+**Removed from the wishlist**
+
+* Soundtoys Little AlterBoy — Mantra is the planned vocal architecture; reconsider only if a specific capability gap is identified.
+* Baby Audio Complete Bundle — Atoms is owned; no remaining justification.
+* Removals confirmed by Jeremy in November 2026 (not mentioned in the October lists): AudioThing Magical Toy Keyboard, AudioThing Toy Bars, AudioThing Wood, Aberrant DSP Complete Bundle, Devious Machines Infiltrator 2, Cableguys ShaperBox 3 Bundle, W.A. Production Loop Engine 3, and W.A. Production InstaComposer 3 (superseded — InstaComposer 4 is owned).
+* Serum is removed from the Codex entirely (no Xfer Serum entry; the Serum Expansion Pack: Hype soundware line is also removed).
+
+**Workflow investigations — NOT purchase items** (tracked as TODOs in [[open-flags]] #21)
+
+* **Ableton MCP / AI-to-Ableton integration** — experimental, workstation-construction concept only (inspect configuration, assist with track/device creation, mappings, racks, repetitive programming). **No AI-control layer may become a live-performance dependency; Ghost Pipes must never require a live AI service to perform a show.**
+* **Ableton Live API / Max for Live** — investigate native capabilities (MIDI generation/transformation, controller integration, macros, parameter mapping, MPE manipulation, song-state automation, custom Ghost Pipes MIDI utilities) before buying more MIDI-generation software.
+* **Third-party Live 12 MIDI Tools** — do not add individual tools to the wishlist. First establish what Live 12 Suite, Max for Live, InstaComposer 4, Pick Pocket, Dr. Fill, Maschine, and the existing controllers already provide; add a MIDI product only for an identified workflow gap.
+
+*Dropped from the wishlist in v2.0 (history): FM8 (turned out to already be owned), UJAM BM Nemesis, UJAM BM Void, Madrona Labs Kaivo, Minimal Audio Rift, Detroit Drums, and the standalone Baby Audio Atoms / Transit 2 entries.*
 
 
 ---
@@ -1374,7 +1437,7 @@ This defines the absolute conflict-free physical map of the primary multi-conduc
 * **Stage Bleed**: Aggressive **Hardware** gating and strict **Physical** microphone null placement are mandatory to protect lo-fi vocal elements from acoustic drum kit reflections.
 
 ### Operational Ripple Effects
-* **Roland P-6 Loop Dependency**: Unmuting WING **Hardware** rack buses that route to the P-6 analog inputs requires immediate **Physical** hardware bypass (`[MFX] + [LO-FI]`) to kill potential digital feedback loops.
+* ~~**Roland P-6 Loop Dependency**~~ — **REMOVED in v2.3.** The P-6 is no longer part of the rig, so its feedback-loop/bypass procedure no longer applies. **Related new concern (v2.3):** with vocals processed in software via the WING USB return path (see [[01.7-workstation]] Section II), any WING bus that feeds the Dell's USB send *and* receives the Dell's USB return must be checked for a software/USB feedback loop before unmuting. Not yet verified — see [[open-flags]] #18.
 * **Electromagnetic Crosstalk** — reworded in v2.0: **If the ART T8 is installed** (its status is now Conditional — see [[01.6-synth-bay]], only added if hum/squeal actually appears at the SC16-I), the Dell 7550's **Physical** power transformer block must reside exclusively on the isolated floor power distribution array to eliminate 60Hz induction hum across the ART T8's nearby analog transformer coils.
 * **Preamp Tolerances**: Static **Physical** patch lines connecting consumer-level gear to the SC16-I input block require software gain offsets ($+6\text{ dB}$ to $+12\text{ dB}$) inside the digital mixer to align line levels with balanced industrial **Hardware** specifications.
 * **Stage Snake Resolution Lock** — reworded in v2.0: Channels **01–09** remain a contiguous, clear block for the acoustic drum microphone array. Channels **11–14** remain a reserved **Physical** midrange block for Sideboard/DI line feeds — **Inputs 13–14** carry the Walrus Canvas Stereo DI feed, while **Inputs 11–12 are currently open/unassigned** pending the Martin X-Series' replacement DI routing decision (the Acoustic Board that formerly fed 11/12 was deleted in v2.0 — see [[01.1-physical-instrument-manifest]] and [[open-flags]] #1). This block should be treated as reserved-but-not-fully-resolved until that decision lands, rather than "permanently resolved."
@@ -1387,7 +1450,49 @@ This defines the absolute conflict-free physical map of the primary multi-conduc
 ---
 
 
-# 🚩 Open Flags — Chapter 01 (v2.2)
+# 1.9a Hardware Wishlist (Considering / Not Yet Purchased) — new in v2.3
+
+Hardware wants for Ghost Pipes. **Nothing in this file is owned, and nothing here is part of the Ground Truth physical manifest until it is purchased and its I/O is defined.** When an item is acquired it moves into the relevant physical section (01.1, 01.2, 01.4, 01.5, 01.6, or 01.7) with full hardware-card detail and its routing registered in [[01.8-bridge]].
+
+Source: Jeremy's October 7, 2026 Master Want List (hardware portions), reconciled in November 2026. Software wants live in [[01.7-workstation]] (Master Wishlist). This file sits in Chapter 01 because the items affect physical routing and I/O (see the Ground Truth Directive in [[00-README]]).
+
+**Governance.** The same rules as the software wishlist apply: a want must answer a real workflow need or provide a distinctive performance interaction or capture capability; a discount alone is not enough; **final integration and I/O must be reconciled against the existing routing before purchase**. The limitations-as-constraints principle ([[01.7-workstation]] Curation Guidance) applies, and any limitation accepted must be flagged. Do not convert a Candidate / Wait / Demo-first item into committed architecture.
+
+**Reconciliation caution.** The October 7 statuses below are as Jeremy recorded them then; they have not been re-confirmed since, except where noted.
+
+## I. Tactile Performance Hardware (Synth Bay / expression area)
+
+* **Gamechanger Audio Triplegraph** — Status: WANT. Highly tactile momentary performance processor with an external effects-loop architecture, at the Synth Bay/expression area. Has overtaken the earlier Coppersound Telegraph V2 concept. 🚩 Integration and routing must be reconciled against Synth Bay I/O (SC16-I/O is undefined — [[open-flags]] #16) before purchase.
+* **Red Panda Tensor** — Status: STRONG CANDIDATE. MIDI-controllable time / reverse / pitch manipulation; potential location is the Triplegraph effects loop. Do not purchase automatically — first confirm the final Triplegraph-loop architecture and its I/O consequences.
+* **Entropy Music EM-4** — Status: PLANNED. Four physical MIDI faders; primary use is BEATSURFING Beatfader and other continuous software-performance parameters. Small, low-complexity control surface (USB/MIDI hub-port requirement not yet assessed).
+* **Entropy Music EM-HORN** — Status: PLANNED. Tactile MIDI performance control at the Synth Bay/expression-control area.
+* **Coppersound Telegraph V2** — Status: SUPERSEDED / pending final confirmation. Triplegraph appears to supersede it. Do not buy both without a distinct role for Telegraph.
+* **Peach Fuzz** — Status: CANDIDATE. Potential guitar-board fuzz; reassess against the current Mothership/Sideboard inventory before purchase.
+* ~~**Walrus Audio Melee**~~ — DROPPED / deprioritized (the Synth Bay/expression concept moved away from it).
+
+## II. Field Capture / Unusual Sound Acquisition
+
+These feed the FOCUS TIME / transformation chain in [[01.7-workstation]] (captured physical sound → playable transformation). When owned, they would belong in the physical manifest ([[01.1-physical-instrument-manifest]]) — Jeremy confirmed (November 2026) both belong there eventually but remain on the wantlist for now.
+
+* **LOM Geofón** — Status: SELECTED / PURCHASED per the October 7 list — **purchase state unverified**; do not record as owned until Jeremy confirms the transaction completed. Geophysical/contact vibration capture.
+* **Tascam Portacapture X8** — Status: WANT (not owned). Field recorder referenced by the FOCUS TIME role description for field-recording capture; moves to the physical manifest on purchase.
+* **LOM Elektrosluch** — Status: WANT / wait for availability. Electromagnetic-field recording. Preferred alternatives while stock is limited: **Elektrosluch Mini City / Elektrosluch 3+** (WAIT / COMPARE — do not substitute an inferior model just because it is in stock).
+* **Cortado Xe Contact Microphone** — Status: CANDIDATE. Lower priority after Geofón; buy only for a meaningfully different capture role.
+
+## III. Infrastructure Decisions (not purchase approvals)
+
+* **SC88 / Stage I/O expansion** — UNRESOLVED infrastructure decision; not an agreed purchase. Reconcile against current routing, actual I/O needs, and [[open-flags]] #16 first.
+* **Martin X-Series DI / preamp** — UNRESOLVED, no product selected. Do not add to the purchase list until [[open-flags]] #1 is decided; Snake Inputs 11/12 stay open.
+
+## IV. Acquisition order (approximate, not mandatory)
+
+From the October 7 list, hardware only: Entropy EM-4 → Entropy EM-HORN → Triplegraph → resolve the Triplegraph-loop processor (Tensor leading). Geofón / Elektrosluch development is a separate source-acquisition track serving a different system function than plugin purchases.
+
+
+---
+
+
+# 🚩 Open Flags — Chapter 01 (v2.3)
 
 Running list of unresolved decisions and unconfirmed assumptions. Ask Claude for this list anytime — "what are the flags."
 
@@ -1396,25 +1501,33 @@ Running list of unresolved decisions and unconfirmed assumptions. Ask Claude for
 3. **1.1 internal cable length** — the Meteora/Gretsch instrument cable length spec may be stale now that the Morley ABC pedalboard sits at the Sideboard rather than the Mothership. **STILL OPEN.** See [[01.1-physical-instrument-manifest]].
 4. ~~1.8 Path 3A wording~~ — RESOLVED. Reworded to note it crosses the board gap.
 5. **Snake Inputs 11/12** — kept open/unassigned pending the Martin's replacement DI routing (Flag #1). Do not reassign yet.
-6. **Snake Input 15** — Roland SPD-One Kick removed from inventory; input is open/unassigned. Still open whether a replacement kick trigger gets chosen later.
+6. **Snake Input 15** — Roland SPD-One Kick removed from inventory; input is open/unassigned. Still open whether a replacement kick trigger gets chosen later. *(v2.3 note: the June 2026 root-level DMX and A/V proposals key lights/video to an envelope follower on this input; they remain non-canonical, so the transient-trigger source for any lighting/video is undefined. Those proposals also still reference the retired KeyLab Essentials 49.)*
 7. ~~1.8 Stage Snake Mapping sync~~ — RESOLVED. Synced with 1.4.
-8. ~~SC16-I Inputs 9–10~~ — RESOLVED. Vocal/gain processing moved to software (BLEASS Vox + Neural DSP Mantra).
+8. ~~SC16-I Inputs 9–10~~ — RESOLVED. Vocal/gain processing moved to software. *(v2.3 correction: Neural DSP Mantra is not owned — planned wishlist; the owned vocal chain is BLEASS Vox. The vocal now reaches the Dell via the WING USB port — see #18.)*
 9. **New Synth Bay controller specs** — KeyLab MkII 61, Native Instruments Maschine, Expressive E Touché SE, and Novation Launch Control XL Mk3 were added using known public product specs, but exact model numbers and Acasis hub port assignments are assumptions, not stage-verified. Specifically: (a) exact Maschine model — "Mk3" hardware assumed; (b) exact Novation unit — "Launch Control XL Mk3" assumed. See [[01.6-synth-bay]].
-10. ~~**Unidentified downloaded plugins**~~ — RESOLVED (October 2026 audit). Jeremy confirmed the local-download plugins were intentionally acquired free plugins; ownership is not an open question merely because installation hasn't begun. Identified and filed in [[01.7-workstation]]: Annulus (Phase Fiasco; Lemon Squeezy receipt), Chippo (free chiptune/retro-digital instrument and pattern generator), Crow Hill Pocket Strings (The Crow Hill Company; $0), Double Freak (Safari Pedals; free), Gneiss (Hvoya Audio; **Free Tier**), Pathfinder (Audio Tech Hub; sample-based instrument/sequencer), Retrospect (Conceptual Machines; rolling-buffer time-warp), Scintillate (Sweet Audio + Signalsmith Audio; spectral reverb / Sparkle Engine), FOCUS TIME (Touch The Universe Productions; audio software), TugMoveEffect / TugGlicento V3 / TugPhonon (2Rule / Tuğrul Akyüz; Gumroad purchases), and Tritik Krush (restored — see #13). *(Remaining gap: Double Freak's function is not recorded — see #13.)*
-11. **Evolve Alloy Lite** — *narrowed.* ~~UJAM Mellow 2~~ — RESOLVED: UJAM Virtual Bassist MELLOW 2, owned, separate Plugin Boutique purchase (not part of Select 5), filed under Bass Personalities. Alloy Lite — ownership is confirmed via the Plugin Boutique library; only the **maker and exact functional role remain unconfirmed** (low priority — verify only if the manifest needs a more exact description).
-12. **TODO — Post-install deployment verification on the Dell 7550.** *(Purpose rewritten October 2026.)* Current state: **Ableton Live is installed; third-party plugin installation has not begun**, so there is no pre-existing plugin environment to scan — do not run an exploratory "mystery plugin" scan. After a **curated** installation (not "install everything owned"), connect the machine via the Claude desktop app and grant access to the VST3/CLAP install folders (typically `C:\Program Files\Common Files\VST3`, `C:\Program Files\Common Files\CLAP`, plus vendor-specific folders), then verify against [[01.7-workstation]]: owned + intentionally installed; owned + intentionally not installed; installed + activated; installed + documented in the Codex; missing dependencies/content; and unexpected/undocumented installations. This is inference from filenames, not a guaranteed source of truth (no visibility into license/activation status) — worth a manual glance at ambiguous results. The curated install list itself is not yet defined.
+10. ~~**Unidentified downloaded plugins**~~ — RESOLVED (October 2026 audit). Jeremy confirmed the local-download plugins were intentionally acquired free plugins; ownership is not an open question merely because installation hasn't begun. Identified and filed in [[01.7-workstation]]: Annulus (Phase Fiasco; Lemon Squeezy receipt), Chippo (free chiptune/retro-digital instrument and pattern generator), Crow Hill Pocket Strings (The Crow Hill Company; $0), Double Freak (Safari Pedals; free), Gneiss (Hvoya Audio; **Free Tier**), Pathfinder (Audio Tech Hub; sample-based instrument/sequencer), Retrospect (Conceptual Machines; rolling-buffer time-warp), Scintillate (Sweet Audio + Signalsmith Audio; spectral reverb / Sparkle Engine), FOCUS TIME (Touch The Universe Productions; audio software), TugMoveEffect / TugGlicento V3 / TugPhonon (2Rule / Tuğrul Akyüz; Gumroad purchases), and Tritik Krush (restored — see #13). *(v2.3: Double Freak is now Safari Audio, role saturation / distortion / preamp-style — source-reported from the local-downloads inventory. Gneiss Free Tier confirmed by Jeremy (Nov 2026), so the tier question is closed. Still open: whether TugMoveEffect / TugGlicento V3 / TugPhonon and Annulus are best tagged `[FREE]`, `[DIRECT]`, or both — the local-downloads inventory lists them as free-plugin discoveries while v2.2 records Gumroad / Lemon Squeezy receipts; and the TugGlicento filename in that inventory carries no "V3". See #19.)*
+11. **Evolve Alloy Lite** — *narrowed.* ~~UJAM Mellow 2~~ — RESOLVED: UJAM Virtual Bassist MELLOW 2, owned, separate Plugin Boutique purchase (not part of Select 5), filed under Bass Personalities. Alloy Lite — ownership is confirmed via the Plugin Boutique library; only the **exact functional role remains unconfirmed** (low priority — verify only if the manifest needs a more exact description). *(v2.3: the Plugin Boutique catalog reports the maker as Excite Audio and the category as instrument — source-reported, unverified.)*
+12. **TODO — Post-install deployment verification on the Dell 7550.** *(Purpose rewritten October 2026.)* Current state: **Ableton Live is installed; third-party plugin installation has not begun**, so there is no pre-existing plugin environment to scan — do not run an exploratory "mystery plugin" scan. After a **curated** installation (not "install everything owned"), connect the machine via the Claude desktop app and grant access to the VST3/CLAP install folders (typically `C:\Program Files\Common Files\VST3`, `C:\Program Files\Common Files\CLAP`, plus vendor-specific folders), then verify against [[01.7-workstation]] (v2.3: the Dell now has a 512GB primary and a 2TB secondary SSD with a hard split — OS/Ableton/core plugin files on the 512GB, sample libraries and project files on the 2TB — so the curated install must set vendor content paths accordingly): owned + intentionally installed; owned + intentionally not installed; installed + activated; installed + documented in the Codex; missing dependencies/content; and unexpected/undocumented installations. This is inference from filenames, not a guaranteed source of truth (no visibility into license/activation status) — worth a manual glance at ambiguous results. The curated install list itself is not yet defined.
 13. **v2.1 plugin manifest rebuild** (raised while folding in the curated Plug In Matrix, 102 titles; updated against the October 2026 audit):
     * ~~Arturia Analog Lab Pro~~ — RESOLVED. Jeremy confirmed this is genuinely the Pro edition (owned separately/upgraded), distinct from the base "Analog Lab V" that Arturia's public KeyLab MkII bundle page lists.
     * ~~Tritik Krush~~ — ~~RESOLVED. Confirmed dropped — no longer part of the owned inventory. Removed from [[01.7-workstation]].~~ **SUPERSEDED (October 2026): RESTORED.** Jeremy's explicit decision overrides the v2.1 "dropped" resolution; owned/acquired free, back in the manifest, not yet installed.
-    * ~~Baby Audio Atoms, United Plugins Relooper, BEATSURFING VRAC+~~ — RESOLVED. Jeremy confirmed all three were intentional purchases; the moves from Master Wishlist to Owned in [[01.7-workstation]] stand as-is. VRAC+ is the correct product name — no separate "VRAC" item.
+    * ~~Baby Audio Atoms, United Plugins Relooper, BEATSURFING VRAC+~~ — RESOLVED. Jeremy confirmed all three were intentional purchases; the moves from Master Wishlist to Owned in [[01.7-workstation]] stand as-is. ~~VRAC+ is the correct product name — no separate "VRAC" item.~~ **Clarified (Nov 2026): VRAC+ is the paid full version of VRAC.** The free VRAC listing in the Plugin Boutique catalog and ownership list is the same product line — one manifest entry (VRAC+), not two.
     * ~~Hardware-bundle origin unconfirmed~~ for GForce Heritage Synths, UVI Model D, Audiomodern OPX, Loopcloud, UAD Empirical Labs EL8 Distressor, and NI "The Gentleman" — RESOLVED (October 2026): all owned as hardware-bundled entitlements tied to the owned and registered Arturia / Native Instruments / Novation hardware ecosystem. Which exact device supplied each license is deliberately not reconstructed unless needed for license recovery.
     * ~~NI "The Gentleman"~~ — RESOLVED (see above): owned, hardware-bundled entitlement.
-    * **Baby Audio Complete Bundle** (still on the Master Wishlist) — now that Atoms is confirmed independently owned, worth confirming whether the Complete Bundle wishlist entry still makes sense as-is or should be re-scoped.
+    * ~~**Baby Audio Complete Bundle**~~ — RESOLVED (v2.3). Removed from the wishlist per the October 21 Workflow Wishlist (Atoms is owned; no remaining justification).
     * ~~"Focus Time"~~ — RESOLVED (October 2026). It *is* audio software: **FOCUS TIME** by Touch The Universe Productions, a free experimental sample instrument / curve-driven time-pitch-texture mangler (VST3), now tracked as a core Ghost Pipes tool. The productivity-app speculation is retired.
     * ~~Excite Audio Motion: Fractal tier~~ — RESOLVED: **Full** version owned (originally Lite; upgraded).
     * ~~UJAM Select 5 contents / ROWDY 2 / FLUXX~~ — RESOLVED: Virtual Drummer BRUTE, Finisher FLUXX, Virtual Bassist ROWDY 2, Beatmaker BERSERK, Groovemate LATIGO. ROWDY 2 is a bassist and FLUXX a finisher — neither is a drummer. All five are available to install and not activated.
     * ~~Newly owned / provenance resolved~~ — RESOLVED: Eventide Blackhole, Phase Fiasco KAZU, Dan Mayo Everything Bundle, Audiomodern Loopmix, Annulus, Pocket Strings, TUG products, Safari Audio Time Machine, Haze (maker: Lunacy), Gneiss Free Tier, Retrospect, Scintillate, Bitwig Studio 8-Track (secondary DAW, not GP core).
-    * **Still unconfirmed maker or exact role:** Lineage Percussion, Drumbo Jr., MSoundFactoryPlayer, Reaktor Synthesizer Bundle (which specific instruments), Haze (function), Double Freak (function), and the descriptions of the many entries marked *new in v2.2* in [[01.7-workstation]], which carry only what the audit recorded.
+    * **Still unconfirmed maker or exact role:** Lineage Percussion, Drumbo Jr., MSoundFactoryPlayer, Reaktor Synthesizer Bundle (which specific instruments), Haze (function — catalog reports distortion / multi-FX, unverified), ~~Double Freak (function)~~ (resolved: saturation / distortion / preamp-style, source-reported), and the descriptions of the many entries marked *new in v2.2* in [[01.7-workstation]], which carry only what the audit recorded.
+    * ~~Safari naming~~ — RESOLVED (Nov 2026): Safari Audio is one developer; "Safari Pedals" retired in the manifest and Recovery Map. ~~Organetta maker~~ — RESOLVED: AudioThing. **EL8 Distressor** — kept `[HARDWARE TIED]` (provenance) and `[PIB]` added (access location); source-reported UA Connect + iLok requirement (see #20).
     See [[01.7-workstation]] Section III for where each of these landed in the manifest.
-14. 🚩 **Vocal chain references to Neural DSP Mantra** — Jeremy confirmed (October 2026) that **Neural DSP Mantra and Darkglass Ultimate are not owned**; both were removed from the committed-purchase lists in [[01.7-workstation]] and filed under "Not Confirmed Owned." [[01.6-synth-bay]] (the Boss VE-22 removal note and the SC16-I Inputs 09–10 entry) and resolved flag #8 above still describe Mantra as part of the software vocal chain. **Not rewritten here** (hardware section left untouched) — those lines need a decision: the vocal chain is currently BLEASS Vox (owned) only, and it is not recorded whether Mantra or another tool is still planned.
+14. 🚩 **Neural DSP Mantra / Darkglass** — *(rewritten v2.3.)* Jeremy confirmed (October 2026) that **Mantra and Darkglass are not owned**, and (October 21 wishlist, Nov 2026 decisions) that both are now **confirmed planned wishlist acquisitions** — Mantra the highest-priority software want and primary planned vocal-processing environment; Darkglass a bass-processing architecture whose role is bass guitar primarily (the band's bass player, via XLR amp or line-in) plus virtual/synth bass. ~~The 01.6 wording that called Mantra "committed pending purchase"~~ — RESOLVED in v2.3 ([[01.6-synth-bay]] now says not owned / planned). **Still open:** (a) the Darkglass product name — Jeremy chose "Ultimate" over the wishlist document's "Ultra"; **not verified against Neural DSP's catalog**; (b) Mantra's physical path is the WING USB return path, unverified — see #18; (c) Darkglass's bass input is unassigned — see #17. [[01.7-workstation]]
 15. 🚩 **Meaning of the `[DRIVE]` tag** — v2.1 defined `[DRIVE]` as a "local C: drive install." The October audit establishes that no third-party plugin is installed on the 7550 yet, so v2.2 redefines `[DRIVE]` as "downloaded/installer held locally; **not an install state**." Confirm this matches how the tag was originally meant (e.g. whether it referred to a different machine's drive), and whether the tag should be retired in favor of the status model in [[01.7-workstation]] Section III.
+16. 🚩 **SC16-I / SC16-O undefined, and P-6/EP-40 removal fallout** — Jeremy confirmed (Nov 2026) the Roland P-6 and TE EP-40 are **removed from the rig**. [[01.6-synth-bay]] now records only the ORC-1 and KP3+ as SC16-I Inputs 01–08 generators and the KP3+ on SC16-O Outputs 01–04, but **which input/output numbers the two samplers occupied is not recorded**, so no numbers were freed or renumbered. The 3.5mm lines and inline isolators in the Synth Node cabling manifest were bought for them; which are now spare is unrecorded. Separately, **SC16-I / SC16-O have no hardware entry anywhere in chapter-01** (01.6 and 01.9 route through them; the 01.5 rack and 01.8 bridge do not define them). Must be defined before any Triplegraph / Tensor / Entropy I/O accounting ([[01.9a-hardware-wishlist]]). Two Acasis ports are now free (no port assignment was recorded).
+17. 🚩 **Bass guitar input not assigned** — The bass is played by the band's bass player (not Jeremy), via XLR from an amp or line-in. No Snake Input is assigned (Inputs 17–22 are open/reserved, 11/12 held for the Martin DI decision) and no bass entry exists in [[01.1-physical-instrument-manifest]]. Needed before Darkglass (wishlist) can be mapped. See [[01.4-killing-floor]] and [[01.8-bridge]].
+18. 🚩 **WING USB vocal return path — unverified** — Jeremy's decision (Nov 2026): the vocal reaches the Dell exclusively through the Behringer WING Rack's USB Audio Port (a Focusrite Scarlett 2i2 is home-studio only, out of scope). Recorded in [[01.7-workstation]] Section II. Unverified: (a) the WING Rack is **PENDING PURCHASE**; (b) the U2EX60 audio extender is **PENDING PURCHASE**; (c) USB channel count/allocation for send + return; (d) round-trip latency and jitter over the 25ft USB-over-Cat6 extension for a live vocal; (e) feedback-loop risk when a WING bus feeds the USB send while the USB return feeds the WING ([[01.9-neural-ripple-concerns]]). Resolves the reasoning gap that flag #8 left (vocal moved to software with no documented round trip).
+19. 🚩 **New v2.3 entries with unverified details** — [[01.7-workstation]]: Yurt Rock **Pick Pocket** / **Dr. Fill** / **Decade** (format — plugin, Max for Live device, or Maschine content — and role); Yurt Rock Maschine Artist Bundle (likely Maschine content); **Subsocial Forever** and **Detunicorn** (developer, format, role); **KSHMR Essentials Kick** (role); **UJAM NEO (Finisher)** (likely Finisher NEO, distinct from Finisher FLUXX); **AudioThing Materia** (exact role); **ZAK Sound Deep Waters** (manifest: ambient reverb; catalog: ambient acoustic instrument) and **Audified ToneKnob Stargazer** (manifest: reverb; catalog: multi-FX) — category conflicts; and the Tug / Annulus acquisition-tag question (see #10). Nothing was guessed; entries carry only what the sources record.
+20. 🚩 **iLok machine licenses — offline operation not verified** — Jeremy chose machine licenses on The Commodore (not a physical iLok key); the interpretation of his "ties to hard drive" answer as machine licenses is an assumption. Source-reported iLok/UA Connect plugins include Moog Mariana and MF-109S, Eventide Blackhole, Soundtoys Crystallizer (the highest-priority Ghost Pipes tool), Sonnox Oxford Inflator, and UAD ATR-102 / EL8. Before deployment verify: authorization works fully offline at performance time; activation count; behavior if the drive or machine changes. The live rig must never depend on the internet. [[01.7-workstation]] Recovery Map.
+21. **TODO — Workflow investigations (not purchases)** — (a) Ableton MCP / AI-to-Ableton integration (experimental; workstation-construction only; never a live dependency); (b) Ableton Live API / Max for Live capabilities, before buying more MIDI-generation software; (c) third-party Live 12 MIDI Tools — first establish what Live 12 Suite, Max for Live, InstaComposer 4, Pick Pocket, Dr. Fill, Maschine, and existing controllers already provide. [[01.7-workstation]] Master Wishlist.
+22. 🚩 **Hardware wishlist reconciliation** — [[01.9a-hardware-wishlist]] is new. Before any purchase: Triplegraph / Tensor / Entropy integration against SC16-I/O (see #16); LOM Geofón purchase state unverified; Tascam Portacapture X8 and Geofón belong in the physical manifest on purchase; SC88 / Stage I/O expansion unresolved. Also: the file is named `01.9a-` so the compiled-edition build script's alphabetical sort keeps it after 01.9 — a name of `01.10-` would sort before 01.2 unless the script's sort is made numeric.
