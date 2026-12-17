@@ -60,4 +60,4 @@ Running list of unresolved decisions and unconfirmed assumptions. Ask Claude for
 37. ~~**Mothership 9V output count**~~ — RESOLVED December 16, 2026. Jeremy confirmed the count: 15 pedals on 9V outputs (10 LVL12 + 5 LVL5) and 2 ML10X on the switchable outputs, 17 total.
 38. ~~**MC6 Pro power source (Mothership)**~~ — MOVED December 16, 2026: the MC6 Pro is on the Sideboard; power tracked in #36.
 39. 🚩 **MC6 Pro DIN gap crossing** — the 5-pin DIN line to the Quadra Thru now crosses the board gap; confirm cable length and umbilical routing. The USB run is on-board again (U2EX60 node moved to the Sideboard, December 16).
-40. 🚩 **U2EX60 MC6 Pro link direction** — this chapter calls the MC6 Pro end the transmitter, but AV Access specifies transmitter at the host computer, receiver at the USB device, and U2EX60 power at the transmitter end. Check the unit labels; if so, the Sideboard unit is the receiver, fed over Cat6, and the table unit needs the adapter.
+40. ~~**U2EX60 MC6 Pro link direction**~~ — RESOLVED December 16, 2026. Jeremy confirmed: the Sideboard unit is the receiver (no adapter of its own); the table unit is the transmitter and takes the adapter.

@@ -5,7 +5,7 @@
 >
 > This is the compiled single-file edition of chapter-01, generated from the per-section source files in `/chapter-01` for tools (GPT, Gemini, etc.) that work best with one document rather than browsing multiple files. The per-section files in `/chapter-01` remain the actively-edited source; this file is regenerated from them each time chapter-01 is updated. If the two ever appear to disagree, the per-section `/chapter-01` files win.
 >
-> **v2.4 revision note (December 2026):** Supersedes v2.3. New Section 1.2a (ML10X / MC6 Pro switching, MIDI and recovery architecture); Section 1.2 (power supply correction, ML10X at 18V, KF-01 inventory changes, EV-30 status); Section 1.8 (MIDI cross-reference, gap-crossing cable); Section 1.9; MC6 Pro moved to the Sideboard; U2EX60 MC6 Pro node moved to the Sideboard; Open Flags #23–#40; proposed EQ2 split-channel mapping and Mono Forge loop layout (not bench-validated). Hard Drive, Atomic Cluster and Prestige removed; EUNA and tuner moved to the Sideboard; Gloamer, Syntax Error 2 and EQ2 added. Nothing new is physically validated.
+> **v2.4 revision note (December 2026):** Supersedes v2.3. New Section 1.2a (ML10X / MC6 Pro switching, MIDI and recovery architecture); Section 1.2 (power supply correction, ML10X at 18V, KF-01 inventory changes, EV-30 status); Section 1.8 (MIDI cross-reference, gap-crossing cable); Section 1.9; MC6 Pro moved to the Sideboard; U2EX60 MC6 Pro receiver moved to the Sideboard (link direction corrected, also in Section 1.7); Open Flags #23–#40; proposed EQ2 split-channel mapping and Mono Forge loop layout (not bench-validated). Hard Drive, Atomic Cluster and Prestige removed; EUNA and tuner moved to the Sideboard; Gloamer, Syntax Error 2 and EQ2 added. Nothing new is physically validated.
 >
 > **v2.3 revision note (November 2026, carried forward):** Supersedes v2.2. Changed: Section 1.7 (Section I Dell storage — 2TB G70 Pro installed with a hard split; Section II Roland P-6 / TE EP-40 data hooks removed and the WING USB vocal return path documented; Section III plugin manifest reconciled against the Plugin Boutique library, the October 21 ownership/wishlist updates, and Jeremy's November decisions — new owned entries, category corrections, Serum removed, a Reference/Educational category, the software wishlist replaced, the limitations-as-creative-constraints principle adopted, recovery map extended); Section 1.6 (Roland P-6 and TE EP-40 removed; SC16-I/O and cabling text updated; Neural DSP Mantra corrected to not-owned/planned); Section 1.9 (P-6 loop-dependency bullet removed); Open Flags (#6, #8, #10–#14 updated; #16–#22 added); new Section 1.9a (Hardware Wishlist). Sections 1.1, 1.2, 1.4, 1.5, and 1.8 are unchanged from v2.2. The exact SC16-I/O numbering freed by the P-6/EP-40 removal, the bass guitar's snake input, and several new-entry classifications are flagged, not resolved.
 >
@@ -353,14 +353,13 @@ This section establishes the terminal "Floor Station" hardware components, inter
 * 🚩 **v2.4**: Sideboard power source not recorded ([[open-flags]] #36); new gap crossings ([[open-flags]] #39)
 * **Status**: Owned Physical Asset
 
-### AV Access U2EX60 (MC6 Pro Node) — relocated from the Mothership in v2.4
-* **Hardware Type**: USB-over-Cat6 Local Hardware Extender Transmitter
+### AV Access U2EX60 (MC6 Pro Node — Receiver) — relocated from the Mothership in v2.4
+* **Hardware Type**: USB-over-Cat6 Hardware Extender Receiver
 * **Physical Electronics**: High-Bandwidth Digital Single-Ended Extender Core
-* **Physical I/O**: 1x USB Type-B Input Port / 1x RJ45 Ethernet Output Hardware Jack
-* **Ground Truth Path**: On the Sideboard beside the MC6 Pro, taking its short USB line on-board and crossing the floor to the table over the 25ft Cat6 umbilical
-* 🚩 **v2.4**: transmitter/receiver naming and power direction need checking ([[open-flags]] #40)
-* **Hardware Role**: Bridges long-distance performance data control lines directly to the computer table
-* **Power Hardware**: USB Bus Voltage Driven from connected host interface
+* **Physical I/O**: 1x RJ45 Ethernet Input Hardware Jack / 4x USB Type-A Ports
+* **Ground Truth Path**: On the Sideboard; the MC6 Pro plugs into one of its USB-A ports, and the 25ft Cat6 umbilical runs to the transmitter at the table
+* **Hardware Role**: Bridges long-distance performance data control lines to the computer table
+* **Power Hardware**: Fed over the Cat6 line from the table transmitter; no adapter on the Sideboard
 * **Status**: Owned Physical Asset
 
 ### Dunlop DVP4 Mini Expression — relocated from the Mothership in v2.0
@@ -986,12 +985,12 @@ This section establishes the definitive physical hardware infrastructure, data c
 * **Power Hardware**: Dedicated External 12VDC / 96W (8A) High-Current Switching Power Supply
 * **Status**: Owned Physical Asset
 
-### U2EX60 Extender Receiver (Data Node)
-* **Hardware Type**: USB-over-Cat6 Long-Distance Hardware Digital Decoding Receiver
-* **Physical Electronics**: Single-Ended Data Extension Core Decoder Circuitry
-* **Physical I/O**: 1x RJ45 Shielded Input Jack / 4x USB Type-A Output Female Hardware Ports
-* **Ground Truth Path**: Receives long-run Cat6 line from the stage floor, outputting via physical USB link into the Acasis host hub
-* **Hardware Role**: Decodes remote floor performance data control lines with zero conversion lag
+### U2EX60 Extender Transmitter (Data Node)
+* **Hardware Type**: USB-over-Cat6 Long-Distance Hardware Extender Transmitter
+* **Physical Electronics**: Single-Ended Data Extension Core Circuitry
+* **Physical I/O**: 1x USB Type-B Host Port / 1x RJ45 Shielded Output Jack
+* **Ground Truth Path**: USB from the Acasis host hub into the transmitter; the long-run Cat6 line goes from it to the receiver on the Sideboard
+* **Hardware Role**: Links the floor MC6 Pro to the computer and powers the Sideboard receiver over Cat6
 * **Power Hardware**: 5VDC Power Supply Adapter block routing straight into the local Desk Clamp Strip
 * **Status**: Owned Physical Asset
 
@@ -1033,7 +1032,7 @@ This section establishes the definitive physical hardware infrastructure, data c
 
 ## II. The Physical Neural Net: Data & Control Wiring — updated in v2.0
 
-* **MIDI Control Line Pipeline**: The physical Morningstar MC6 Pro floor unit outputs data via physical USB into a local extender transmitter. A 25ft rugged, shielded Cat6 Ethernet cable runs across the physical stage floor to reach the U2EX60 Receiver at the table, terminating into a physical port on the Acasis hub.
+* **MIDI Control Line Pipeline**: The Morningstar MC6 Pro on the Sideboard connects by USB to the U2EX60 Receiver beside it. A 25ft rugged, shielded Cat6 Ethernet cable runs across the physical stage floor to the U2EX60 Transmitter at the table, which connects by USB to the Acasis hub.
 * **USB Audio Line Pipeline**: A physical USB/Thunderbolt cable outputs digital audio from the Dell Precision 7550 into a table extender transmitter. A 25ft rugged, shielded Cat6 line routes across the floor space to hit the receiver inside the 8U/10U Rack, terminating via physical USB Type-B straight into the Behringer WING's digital card.
 * ~~**Roland P-6 / TE EP-40 Data Hooks**~~ — **REMOVED in v2.3.** Both samplers are no longer part of the rig (see [[01.6-synth-bay]]). The two Acasis ports they occupied are free; no port assignment is recorded for them.
 * **Vocal Return Path (WING USB) — new in v2.3**: The vocal transducer (Phone Receiver Microphone) reaches the Dell Precision 7550 **exclusively through the Behringer WING Rack's USB Audio Port** (see [[01.5-anchor-rack]]): Snake Input 16 → WING → USB audio to the Dell → software vocal chain (BLEASS Vox now; Neural DSP Mantra is not owned — wishlist — only if acquired) → back to the WING over the same USB link. No other audio interface is part of the Ghost Pipes performance path (a Focusrite Scarlett 2i2 exists only in Jeremy's home studio and is out of scope for this Codex). 🚩 The WING Rack is still PENDING PURCHASE, the U2EX60 audio extender is PENDING PURCHASE, and USB channel allocation and round-trip latency over the 25ft Cat6 extension are **unverified** — see [[open-flags]] #18.
@@ -1477,10 +1476,10 @@ This section establishes the definitive physical "Ground Truth" for all long-run
 
 ### AV Access U2EX60 (Data Pipeline Node)
 * **Hardware Type**: USB-over-Cat6 Long-Distance Hardware Data Extender
-* **Physical I/O**: USB Type-B Input (Transmitter side) / Shielded RJ45 In-Out Ports / Quad USB Type-A Ports (Receiver side)
-* **Ground Truth Path**: A short on-board USB cable runs from the MC6 Pro into its U2EX60 node, both on the Sideboard since v2.4. A 25ft rugged, shielded Cat6 Ethernet cable runs across the physical stage floor to the unit at the table, docking directly into the active Acasis hub (🚩 TX/RX naming, [[open-flags]] #40)
+* **Physical I/O**: USB Type-B Host Input (Transmitter, at the table) / Shielded RJ45 Ports / Quad USB Type-A Ports (Receiver, on the Sideboard)
+* **Ground Truth Path**: v2.4: the MC6 Pro connects by USB to the receiver beside it on the Sideboard. A 25ft rugged, shielded Cat6 Ethernet cable runs across the physical stage floor to the transmitter at the table, which connects by USB to the active Acasis hub
 * **Hardware Role**: Master physical data trunk line bridging the floor controller straight to the workstation hub
-* **Power Hardware**: 5VDC External Power Adapter module connected to the local table Desk Clamp Power Strip
+* **Power Hardware**: 5VDC External Power Adapter at the table transmitter (local Desk Clamp Power Strip); the Sideboard receiver is powered over Cat6
 * **Status**: Owned Physical Asset
 
 ### AV Access U2EX60 (Audio Pipeline Node)
@@ -1545,7 +1544,8 @@ This defines the absolute conflict-free physical map of the primary multi-conduc
 * **5-Pin DIN MIDI Cable**: 6x Standard DIN lines (1ft-3ft; v2.3 count, the provisional EQ2 Lane 3 link adds one) | Interconnects the MC6 Pro, Quadra Thru, and floor processors across the Mothership
 * **5-Pin DIN to 1/4" TRS (Type A) Adapter**: 1x Custom adapter line (1ft-2ft) | Connects Quadra Thru Lane 4 directly to the Red Panda Particle 2 loop entry port
 * **1/4" TRS Control Cable**: 3x Balanced lines (2ft-4ft) | Specialized inter-board analog control routing links
-* **USB Type-B to Type-A Cable**: 1x Shielded data line (3ft-6ft) | Feeds the physical MC6 Pro controller directly into the local table transmitter extender
+* **USB Type-B to Type-A Cable**: 1x Shielded data line (3ft-6ft) | v2.4: connects the table U2EX60 transmitter to the Acasis hub
+* **USB Type-A to Type-C Cable** — v2.4: 1x short data line | MC6 Pro to the Sideboard U2EX60 receiver; confirm it is on hand
 * **XLR Male to Female Stage Cable**: 2x Shielded mic lines (15ft) | Connects standalone vocal and chaos microphones from stands to the main Snake Box ports
 * **Pigtronix Tuner–to–ML10X #1 Cable** — v2.4: 1x 1/4" TS gap-crossing cable (Sideboard → Mothership), carrying the buffered signal. It replaces the v2.0 Morley ABC–to–EUNA crossing; EUNA now sits beside the Morley ABC on the Sideboard ([[01.2-mothership-and-sideboard]]).
 
@@ -1678,4 +1678,4 @@ Running list of unresolved decisions and unconfirmed assumptions. Ask Claude for
 37. ~~**Mothership 9V output count**~~ — RESOLVED December 16, 2026. Jeremy confirmed the count: 15 pedals on 9V outputs (10 LVL12 + 5 LVL5) and 2 ML10X on the switchable outputs, 17 total.
 38. ~~**MC6 Pro power source (Mothership)**~~ — MOVED December 16, 2026: the MC6 Pro is on the Sideboard; power tracked in #36.
 39. 🚩 **MC6 Pro DIN gap crossing** — the 5-pin DIN line to the Quadra Thru now crosses the board gap; confirm cable length and umbilical routing. The USB run is on-board again (U2EX60 node moved to the Sideboard, December 16).
-40. 🚩 **U2EX60 MC6 Pro link direction** — this chapter calls the MC6 Pro end the transmitter, but AV Access specifies transmitter at the host computer, receiver at the USB device, and U2EX60 power at the transmitter end. Check the unit labels; if so, the Sideboard unit is the receiver, fed over Cat6, and the table unit needs the adapter.
+40. ~~**U2EX60 MC6 Pro link direction**~~ — RESOLVED December 16, 2026. Jeremy confirmed: the Sideboard unit is the receiver (no adapter of its own); the table unit is the transmitter and takes the adapter.
