@@ -1,9 +1,9 @@
-# 🚩 Open Flags — Chapter 01 (v2.3)
+# 🚩 Open Flags — Chapter 01 (v2.4)
 
 Running list of unresolved decisions and unconfirmed assumptions. Ask Claude for this list anytime — "what are the flags."
 
 1. **Martin X-Series acoustic routing** — [[01.3-acoustic-board|The Acoustic Board]] is deleted; the Martin needs a new DI/preamp path suited to its active/powered Fishman pickup. **UNRESOLVED — no hardware chosen yet.** See [[01.1-physical-instrument-manifest]].
-2. ~~Morley-ABC-to-EUNA cable~~ — RESOLVED. Registered in [[01.8-bridge]] Section V as a new 1/4" TS gap-crossing line.
+2. ~~Morley-ABC-to-EUNA cable~~ — RESOLVED. Registered in [[01.8-bridge]] Section V as a new 1/4" TS gap-crossing line. (v2.4: superseded; EUNA moved to the Sideboard and the crossing is now tuner → ML10X #1.)
 3. **1.1 internal cable length** — the Meteora/Gretsch instrument cable length spec may be stale now that the Morley ABC pedalboard sits at the Sideboard rather than the Mothership. **STILL OPEN.** See [[01.1-physical-instrument-manifest]].
 4. ~~1.8 Path 3A wording~~ — RESOLVED. Reworded to note it crosses the board gap.
 5. **Snake Inputs 11/12** — kept open/unassigned pending the Martin's replacement DI routing (Flag #1). Do not reassign yet.
@@ -37,3 +37,25 @@ Running list of unresolved decisions and unconfirmed assumptions. Ask Claude for
 20. 🚩 **iLok machine licenses — offline operation not verified** — Jeremy chose machine licenses on The Commodore (not a physical iLok key); the interpretation of his "ties to hard drive" answer as machine licenses is an assumption. Source-reported iLok/UA Connect plugins include Moog Mariana and MF-109S, Eventide Blackhole, Soundtoys Crystallizer (the highest-priority Ghost Pipes tool), Sonnox Oxford Inflator, and UAD ATR-102 / EL8. Before deployment verify: authorization works fully offline at performance time; activation count; behavior if the drive or machine changes. The live rig must never depend on the internet. [[01.7-workstation]] Recovery Map.
 21. **TODO — Workflow investigations (not purchases)** — (a) Ableton MCP / AI-to-Ableton integration (experimental; workstation-construction only; never a live dependency); (b) Ableton Live API / Max for Live capabilities, before buying more MIDI-generation software; (c) third-party Live 12 MIDI Tools — first establish what Live 12 Suite, Max for Live, InstaComposer 4, Pick Pocket, Dr. Fill, Maschine, and existing controllers already provide. [[01.7-workstation]] Master Wishlist.
 22. 🚩 **Hardware wishlist reconciliation** — [[01.9a-hardware-wishlist]] is new. Before any purchase: Triplegraph / Tensor / Entropy integration against SC16-I/O (see #16); LOM Geofón purchase state unverified; Tascam Portacapture X8 and Geofón belong in the physical manifest on purchase; SC88 / Stage I/O expansion unresolved. Also: the file is named `01.9a-` so the compiled-edition build script's alphabetical sort keeps it after 01.9 — a name of `01.10-` would sort before 01.2 unless the script's sort is made numeric.
+23. ~~**KF-01 physical inventory is out of date**~~ — RESOLVED December 16, 2026. Removal, relocation and addition list confirmed by Jeremy; see [[01.2-mothership-and-sideboard]].
+24. 🚩 **Syntax Error 2 final routing** — Architecture A or B; B is the first bench test. Unit ordered December 15, not yet installed. [[01.2a-switching-midi-architecture]] II.
+25. 🚩 **Wet/dry phase, latency and gain balance** — untested. [[01.2a-switching-midi-architecture]] II.
+26. 🚩 **ML10X averaging vs. summing** — compare level and clipping behavior on the bench.
+27. 🚩 **18V deployment** — verify toggle settings, polarity and actual draw (ML10X 160mA minimum against 250mA available per output); re-tally all 9V loads across LVL12 and LVL5; confirm LVL5 installed.
+28. 🚩 **EQ2 and Syntax Error 2 MIDI connectivity** — EQ2 provisionally on Lane 3 (Quadra Thru output 3 → EQ2 → OD-200); verify, assign a channel, and check whether the OD-200 still receives MIDI with the EQ2 unpowered. Syntax Error 2 has no port or channel. [[01.8-bridge]].
+29. 🚩 **MC6 Pro state sync with Ableton** — the ML10X cannot report state.
+30. 🚩 **SAFE MODE** — programming and recovery testing pending, including behavior with Advanced-mode presets on stable firmware.
+31. 🚩 **Expression Catchup and parameter initialization** — confirm MC6 Pro firmware is v3.14.0 or later and test.
+32. 🚩 **Advanced-mode spillover** — build and test trails per destination preset.
+33. 🚩 **ML10X v1.2** — await stable release, then evaluate. Installed firmware versions not yet recorded.
+34. 🚩 **Mono Forge loop layout** — proposed: B-Tip EQ2 CH1, B-Ring Gloamer, C-Ring Syntax Error 2, E-Ring spare or Architecture A dry return. Validate on the bench; recount insert, patch and power cables.
+35. 🚩 **EQ2 split-channel bench validation** ([[01.2-mothership-and-sideboard]]):
+    * Both jack pairs stay separate (no bleed or ground noise) through preset changes and bypass.
+    * The IR-2 returns stereo.
+    * Lowering CH2 lets existing delay and reverb tails decay.
+    * With CH1 as gate source and B-Tip out of the route, CH2 still passes audio.
+    * Behavior of CH2 when the EQ2 loses power; include a flat EQ2 preset in SAFE MODE (#30).
+    * Source Audio's documentation of Stereo In, Stereo Out for pre-amp plus FX-loop inserts: not found in the manual copy consulted.
+36. 🚩 **Sideboard power for EUNA and tuner** — 120mA and 100mA at 9V, no recorded source; the Vires Supply distribution block is still pending purchase.
+37. ~~**Mothership 9V output count**~~ — RESOLVED December 16, 2026. Jeremy confirmed the count: 15 pedals on 9V outputs (10 LVL12 + 5 LVL5) and 2 ML10X on the switchable outputs, 17 total.
+38. 🚩 **MC6 Pro power source** — not among the 17 outputs; record how it is powered. It must stay powered without Ableton for SAFE MODE.

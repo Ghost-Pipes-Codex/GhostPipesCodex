@@ -1,11 +1,13 @@
 # GHOST PIPES CODEX — CHAPTER 01: THE MANIFEST
-## Project: Ghost Pipes | Version: v2.3 (compiled single-file edition)
+## Project: Ghost Pipes | Version: v2.4 (compiled single-file edition)
 
 > **Ground Truth Directive:** This document constitutes the absolute physical "Ground Truth" for the Ghost Pipes project. It defines the physical existence, hardware specifications, and analog/digital I/O of all gear across the primary project islands. Physical hardware routing definitions in this chapter must always be prioritized before any software logic, DAW configurations, or MIDI CC mappings.
 >
 > This is the compiled single-file edition of chapter-01, generated from the per-section source files in `/chapter-01` for tools (GPT, Gemini, etc.) that work best with one document rather than browsing multiple files. The per-section files in `/chapter-01` remain the actively-edited source; this file is regenerated from them each time chapter-01 is updated. If the two ever appear to disagree, the per-section `/chapter-01` files win.
 >
-> **v2.3 revision note (November 2026):** Supersedes v2.2. Changed: Section 1.7 (Section I Dell storage — 2TB G70 Pro installed with a hard split; Section II Roland P-6 / TE EP-40 data hooks removed and the WING USB vocal return path documented; Section III plugin manifest reconciled against the Plugin Boutique library, the October 21 ownership/wishlist updates, and Jeremy's November decisions — new owned entries, category corrections, Serum removed, a Reference/Educational category, the software wishlist replaced, the limitations-as-creative-constraints principle adopted, recovery map extended); Section 1.6 (Roland P-6 and TE EP-40 removed; SC16-I/O and cabling text updated; Neural DSP Mantra corrected to not-owned/planned); Section 1.9 (P-6 loop-dependency bullet removed); Open Flags (#6, #8, #10–#14 updated; #16–#22 added); new Section 1.9a (Hardware Wishlist). Sections 1.1, 1.2, 1.4, 1.5, and 1.8 are unchanged from v2.2. The exact SC16-I/O numbering freed by the P-6/EP-40 removal, the bass guitar's snake input, and several new-entry classifications are flagged, not resolved.
+> **v2.4 revision note (December 2026):** Supersedes v2.3. New Section 1.2a (ML10X / MC6 Pro switching, MIDI and recovery architecture); Section 1.2 (power supply correction, ML10X at 18V, KF-01 inventory changes, EV-30 status); Section 1.8 (MIDI cross-reference, gap-crossing cable); Section 1.9; Open Flags #23–#38; proposed EQ2 split-channel mapping and Mono Forge loop layout (not bench-validated). Hard Drive, Atomic Cluster and Prestige removed; EUNA and tuner moved to the Sideboard; Gloamer, Syntax Error 2 and EQ2 added. Nothing new is physically validated.
+>
+> **v2.3 revision note (November 2026, carried forward):** Supersedes v2.2. Changed: Section 1.7 (Section I Dell storage — 2TB G70 Pro installed with a hard split; Section II Roland P-6 / TE EP-40 data hooks removed and the WING USB vocal return path documented; Section III plugin manifest reconciled against the Plugin Boutique library, the October 21 ownership/wishlist updates, and Jeremy's November decisions — new owned entries, category corrections, Serum removed, a Reference/Educational category, the software wishlist replaced, the limitations-as-creative-constraints principle adopted, recovery map extended); Section 1.6 (Roland P-6 and TE EP-40 removed; SC16-I/O and cabling text updated; Neural DSP Mantra corrected to not-owned/planned); Section 1.9 (P-6 loop-dependency bullet removed); Open Flags (#6, #8, #10–#14 updated; #16–#22 added); new Section 1.9a (Hardware Wishlist). Sections 1.1, 1.2, 1.4, 1.5, and 1.8 are unchanged from v2.2. The exact SC16-I/O numbering freed by the P-6/EP-40 removal, the bass guitar's snake input, and several new-entry classifications are flagged, not resolved.
 >
 > **v2.2 revision note (October 2026, carried forward):** Supersedes v2.1. Only Section 1.7.III (the plugin/software manifest) and the Open Flags changed, reconciled against the October 2026 Definitive Plugin & Software Update: ownership gaps closed; deployment state recorded (Ableton Live installed on the Dell 7550, third-party plugin deployment not yet begun — ownership is tracked separately from installation/activation); Tritik Krush restored; FOCUS TIME, Scintillate, Retrospect, Gneiss (Free Tier), VRAC+, and Motion: Fractal (Full) resolved; Eventide Blackhole, Phase Fiasco KAZU, the Dan Mayo Everything Bundle, and Audiomodern Loopmix added as owned; UJAM Select 5 contents and MELLOW 2 resolved; hardware-bundled entitlements resolved as owned; Neural DSP Mantra and Darkglass Ultimate removed from the owned/committed lists (not owned); compact recovery map added. Open Flags #10–#13 updated, #14–#15 added. All physical hardware sections (1.1, 1.2, 1.4, 1.5, 1.6, 1.8, 1.9) are unchanged from v2.1.
 >
@@ -104,35 +106,25 @@ This section establishes the definitive Physical Hardware "Ground Truth" for all
 
 This section establishes the definitive Physical Hardware "Ground Truth" for the primary processing island floor footprint.
 
+> **v2.4 KF-01 update (confirmed by Jeremy, December 16, 2026):**
+> * **Removed from KF-01:** JHS Hard Drive, EHX Pico Atomic Cluster, JHS Prestige, Source Audio Spectrum (being returned), Digitech Drop, Gravity Mini, PolyTune 3 Mini.
+> * **Moved to the Sideboard:** 29 Pedals EUNA, Pigtronix Tuner.
+> * **Staying:** EHX Big Muff Pi 2, Red Panda Particle 2.
+> * **New to the Mothership:** Pigtronix Gloamer, Alexander Syntax Error 2, Source Audio EQ2 (serving both the Mono Forge and the Atmosphere input).
+>
+> This is the inventory decision; installation and wiring are not yet physically validated. The December 12 layout images and board renders predate it; where they differ, this list governs.
+
 ## I. Command & Utility Hardware
 
 > **v2.0 note:** The Morley ABC Pedal and the Dunlop DVP4 Mini Expression pedal have both relocated to [[#1.2.1 The Sideboard: Physical Hardware Manifest & Signal Chain|The Sideboard]] — see Section 1.2.1.I below. They are no longer part of the Mothership's on-board inventory.
-
-### 29 Pedals EUNA
-* **Hardware Type**: Input Buffer and Line Driver Analog Hardware
-* **Physical Electronics**: High-Headroom Discrete Class-A Analog Buffer Circuitry
-* **Physical I/O**: 1/4" Mono TS Input Jack / 1/4" Mono TS Output Jack
-* **Ground Truth Path**: A physical 1/4" TS cable crosses the stage floor gap from the Sideboard-mounted Morley ABC pedal's output, terminating at the EUNA input on the Mothership (previously a short on-board cable when the Morley ABC lived on the Mothership; now a gap-crossing run — see [[open-flags]] #2 for the cable's cabling-manifest registration in [[01.8-bridge]])
-* **Hardware Role**: Base signal shaper and input line driver to eliminate cable capacitance loading
-* **Power Hardware**: 9VDC / 120mA Isolated DC Power Port
-* **Status**: Owned Physical Asset
-
-### Pigtronix Tuner
-* **Hardware Type**: Chromatic Tuning and System Mute Digital Hardware
-* **Physical Electronics**: High-Visibility LED Matrix Tracking Circuitry
-* **Physical I/O**: 1/4" Mono TS Input Jack / 1/4" Mono TS Output Jack
-* **Ground Truth Path**: Physical cable links the EUNA output directly to the input of the tuner
-* **Hardware Role**: Provides precise pitch tracking and acts as a global physical system mute switch
-* **Power Hardware**: 9VDC / 100mA Isolated DC Power Port
-* **Status**: Owned Physical Asset
 
 ### Morningstar ML10X #1 (The Mono Forge)
 * **Hardware Type**: Reconfigurable Matrix Switcher Hardware with Digital Control and an Analog Path
 * **Physical Electronics**: High-Headroom Pure Analog Solid-State Routing Matrix
 * **Physical I/O**: 5x Stereo TRS Hardware Jacks (Configured as independent Tip/Ring Split Mono Loops)
-* **Ground Truth Path**: Input fed via physical patch cable from the Pigtronix Tuner output; loops breakout via custom insert cables to gain pedals
+* **Ground Truth Path**: Input fed by a gap-crossing cable from the Pigtronix Tuner output on the Sideboard; loops breakout via custom insert cables to gain pedals
 * **Hardware Role**: Houses the dynamic automation and automated matrix loop switching engine for mono gain stages
-* **Power Hardware**: 9VDC / 160mA Isolated DC Power Port
+* **Power Hardware**: **18VDC** (adopted v2.4) from LVL12 switchable output; center-negative, 160mA minimum. Not yet physically validated ([[open-flags]] #27). Architecture: [[01.2a-switching-midi-architecture]]
 * **Status**: Owned Physical Asset
 
 ### Morningstar ML10X #2 (The Atmosphere)
@@ -141,14 +133,14 @@ This section establishes the definitive Physical Hardware "Ground Truth" for the
 * **Physical I/O**: 5x Stereo TRS Hardware Jacks (Operating in full stereo spatial processing mode)
 * **Ground Truth Path**: Physical loop connections send/return to the stereo delay, reverb, and modulation hardware blocks
 * **Hardware Role**: Directs automated routing, spatial placement, and ambient texture parallel matrices
-* **Power Hardware**: 9VDC / 160mA Isolated DC Power Port
+* **Power Hardware**: **18VDC** (adopted v2.4) from LVL12 switchable output; center-negative, 160mA minimum. Not yet physically validated ([[open-flags]] #27). Architecture: [[01.2a-switching-midi-architecture]]
 * **Status**: Owned Physical Asset
 
 ### Boss IR-2
 * **Hardware Type**: Amplifier Simulator and Cabinet Impulse Response DSP Hardware
 * **Physical Electronics**: High-Resolution 32-bit Floating-Point Digital Signal Processing Hardware
 * **Physical I/O**: 1/4" Mono Input, TRS Stereo Return, Mono Send, Dual Mono Output Hardware Jacks
-* **Ground Truth Path**: Input jack receives output from ML10X #1; Send and Return jacks intercept the entire ML10X #2 stereo matrix
+* **Ground Truth Path**: Input jack receives output from ML10X #1; Send feeds EQ2 Channel 2 and then ML10X #2; Return receives the ML10X #2 stereo matrix
 * **Hardware Role**: Central analog amplifier profile simulator and primary stereo splitter module
 * **Power Hardware**: 9VDC / 160mA Isolated DC Power Port
 * **Status**: Owned Physical Asset
@@ -189,14 +181,15 @@ This section establishes the definitive Physical Hardware "Ground Truth" for the
 * **Power Hardware**: N/A (Fully Passive Shielded Enclosure)
 * **Status**: Owned Physical Asset
 
-### Fender Engine Room LVL 12 (x2)
-* **Hardware Type**: High-Capacity Isolated Multi-Output DC Power Supply Hardware
-* **Physical Electronics**: Independent Toroidal Transformer Isolation Power Regulation Circuits
-* **Physical I/O**: 12 Clean Isolated DC Output Hardware Ports per individual chassis unit
-* **Ground Truth Path**: Distributes physical DC power lines throughout the entire Mothership command and loop array
-* **Hardware Role**: Supplies ripple-free, isolated voltage to protect the high-gain floor audio architecture from mains noise
-* **Power Hardware**: 120VAC Mains Input via standard physical IEC connector
-* **Status**: Owned Physical Assets
+### Fender Engine Room LVL12 (main) + LVL5 (auxiliary)
+* **Hardware Type**: Isolated Multi-Output DC Power Supply Hardware
+* **Physical I/O (LVL12)**: 10x fixed 9VDC / 500mA outputs; 2x switchable outputs (9V 500mA, 12V 375mA, **18V 250mA**)
+* **Allocation (v2.4)**: switchable output 1 → ML10X #1 at 18V; switchable output 2 → ML10X #2 at 18V. No additional supply is required for this change.
+* **Caution**: verify each toggle before connecting. Syntax Error 2 is 9V only.
+* **Ground Truth Path**: Distributes DC power to the Mothership command and loop array
+* **Power Hardware**: Mains input via IEC connector
+* **Status**: LVL12 owned. LVL5 ordered used December 10, 2026; installation not confirmed ([[open-flags]] #27)
+* **v2.4 correction**: v2.3 listed two LVL12 units; the current layout is one LVL12 plus one LVL5.
 
 ## II. Mono Forge (ML10X #1) Hardware Loop Inventory
 
@@ -216,36 +209,12 @@ This section establishes the definitive Physical Hardware "Ground Truth" for the
 * **Power Hardware**: 9VDC / 100mA Isolated Power Connection
 * **Status**: Owned Physical Asset
 
-### EHX Pico Atomic Cluster
-* **Hardware Type**: Spectral Decomposition and Ring-Modulation Glitch DSP Hardware Pedal
-* **Physical Matrix Insertion**: Morningstar ML10X #1 Loop B-Tip Breakout Port
-* **Ground Truth Path**: Linked via custom physical color-coded breakout insert cable (Black = Tip)
-* **Hardware Role**: Reduces frequency resolution to generate resonant oscillations directly related to input signal for unstable harmonic degradation and rhythmic glitch textures
-* **Power Hardware**: 9VDC / 100mA Isolated Power Connection
-* **Status**: Owned Physical Asset
-
-### JHS Prestige
-* **Hardware Type**: Discrete Clean Boost and Buffer Analog Hardware Pedal
-* **Physical Matrix Insertion**: Morningstar ML10X #1 Loop B-Ring Breakout Port
-* **Ground Truth Path**: Linked via custom physical color-coded breakout insert cable (Red = Ring)
-* **Hardware Role**: Serves as an always-on line driver or discrete solo booster to push down-chain gain stages
-* **Power Hardware**: 9VDC / 10mA Isolated Power Connection
-* **Status**: Owned Physical Asset
-
 ### JHS Crayon
 * **Hardware Type**: Compact British Console Style Overdrive/Preamp Analog Hardware Pedal
 * **Physical Matrix Insertion**: Morningstar ML10X #1 Loop C-Tip Breakout Port
 * **Ground Truth Path**: Linked via custom physical color-coded breakout insert cable (Black = Tip)
 * **Hardware Role**: Supplies a lo-fi overdrive profile, serving as the "Trash Foundation" sonic layer
 * **Power Hardware**: 9VDC / 12mA Isolated Power Connection
-* **Status**: Owned Physical Asset
-
-### JHS Hard Drive
-* **Hardware Type**: Surgical Industrial High-Gain Distortion Analog Hardware Pedal
-* **Physical Matrix Insertion**: Morningstar ML10X #1 Loop C-Ring Breakout Port
-* **Ground Truth Path**: Linked via custom physical color-coded breakout insert cable (Red = Ring)
-* **Hardware Role**: Primary heavy high-gain generator for aggressive industrial riff tracking
-* **Power Hardware**: 9VDC / 78mA Isolated Power Connection
 * **Status**: Owned Physical Asset
 
 ### EHX Big Muff Pi 2
@@ -271,6 +240,37 @@ This section establishes the definitive Physical Hardware "Ground Truth" for the
 * **Hardware Role**: Freezes active signal audio blocks to build massive under-layer drone pads
 * **Power Hardware**: 9VDC / 100mA Isolated Power Connection
 * **Status**: Owned Physical Asset
+
+### Pigtronix Gloamer
+* **Hardware Type**: Dynamics / Volume-Swell Effect Pedal
+* **Physical Matrix Insertion**: ML10X #1 Loop B-Ring (PROPOSED; shares the B insert cable with EQ2 CH1: Black = Tip = EQ2, Red = Ring = Gloamer)
+* **Power Hardware**: 🚩 Verify voltage and current from the unit
+* **Status**: Owned (used unit ordered December 10, 2026); new to the Mothership. The Spectrum-to-Gloamer sidechain drawn in the December 12 layout no longer applies.
+
+### Alexander Syntax Error 2
+* **Hardware Type**: Digital Glitch / Bit-Manipulation Effect Pedal
+* **Physical Matrix Insertion**: 🚩 Candidate C-Ring; architecture not final ([[01.2a-switching-midi-architecture]])
+* **Power Hardware**: 9VDC only, 250mA minimum, center-negative, isolated
+* **Status**: Used unit ordered December 15, 2026; new to the Mothership, not yet installed
+
+### Source Audio EQ2
+* **Hardware Type**: Programmable Two-Channel 10-Band Equalizer DSP Pedal
+* **Physical Matrix Insertion**: One unit, two separate mono paths (mapping below)
+* **Power Hardware**: 9VDC, 180mA minimum, center-negative
+* **Status**: Owned (ordered used December 10, 2026); new to the Mothership. Wiring is **PROPOSED**, not bench-validated ([[open-flags]] #35)
+
+#### Mothership EQ2 split-channel mapping (PROPOSED)
+| EQ2 path | Proposed physical patch | Job |
+|---|---|---|
+| **CH1 — Mono Forge, reorderable** | ML10X #1 B-Tip SEND → EQ2 INPUT 1 → EQ2 OUTPUT 1 → ML10X #1 B-Tip RETURN. The Mono Forge output feeds the IR-2 main input. | EQ before dirt shapes what drives it; EQ after dirt corrects the resulting tone. B-Tip is the physical address; each ML10X preset sets the processing order. |
+| **CH2 — Atmosphere feed, fixed** | IR-2 mono SEND → EQ2 INPUT 2 → EQ2 OUTPUT 2 → ML10X #2 input. The Atmosphere's stereo output returns to the IR-2 stereo TRS RETURN. | Post-amp EQ and level before the stereo effects, with swells and noise management to test. Fixed patch; uses no Atmosphere effect loop. |
+
+* **Neuro routing**: Stereo In, Stereo Out, with Split Mode on for independent EQ settings. "Stereo" here means both jack pairs; they carry separate mono feeds.
+* **Presets**: one EQ2 MIDI preset recalls both channels. Program them together per song or scene.
+* **IR-2**: the Send is mono; set the Return to stereo (a stored IR-2 setting).
+* **Noise gate**: enable is per channel and `Gate Source` selects Channel 1 or 2. If CH1 is the trigger and a preset takes B-Tip out of the route, CH2 must still pass audio.
+* **Single point of failure**: CH2 is in series with the IR-2 FX loop. Behavior on EQ2 power loss is not documented in the manual consulted.
+* **MIDI**: provisional, see [[01.8-bridge]] Lane 3.
 
 ## III. The Atmosphere (ML10X #2) Hardware Inventory
 
@@ -317,6 +317,7 @@ This section establishes the definitive Physical Hardware "Ground Truth" for the
 ## IV. Internal Physical Cabling Manifest (The Command & Processing Array)
 * **Component Item**: Localized Internal Patch and Power Cable Management Array
 * **Hardware Type**: High-Fidelity Shielded Core Patch Cord Routing Infrastructure
+* 🚩 **v2.4**: counts below are the v2.3 figures; recount after the new layout is wired
 * **Physical Elements**: 10x 1/4" TRS to Dual TS Insert Cables (1ft-2ft, Black=Tip, Red=Ring); 15x 1/4" Mono TS Patch Cables (6in-1ft); 15x DC Barrel Power lines
 * **Ground Truth Path**: Routes all inputs, matrix breakouts, interconnect loops, and Fender supply taps within the Mothership base perimeter
 * **Hardware Role**: Handles internal board interconnections, power distribution, and matrix signal shielding
@@ -335,9 +336,29 @@ This section establishes the terminal "Floor Station" hardware components, inter
 * **Hardware Type**: Passive Instrument Selector Analog Hardware Switcher
 * **Physical Electronics**: Mechanical True-Bypass Passive Switch Matrix
 * **Physical I/O**: 3x 1/4" Mono TS Input Jacks / 1x 1/4" Mono TS Output Jack
-* **Ground Truth Path**: Receives physical instrument cables directly from the Meteora (A), Gretsch (B), and Dojo-DLX (C) — these instruments now plug in at the Sideboard first. The switched output then crosses the stage floor gap via a 1/4" TS cable to reach the 29 Pedals EUNA input on the Mothership (see [[01.2-mothership-and-sideboard#29 Pedals EUNA|EUNA entry above]] and the cabling registration in [[01.8-bridge]]). **Note:** this crossing carries an unbuffered high-Z passive-switched instrument signal over a longer run than the pre-v2.0 layout — a shielded, low-capacitance cable is recommended given the distance.
+* **Ground Truth Path**: Receives physical instrument cables directly from the Meteora (A), Gretsch (B), and Dojo-DLX (C) — these instruments now plug in at the Sideboard first. **v2.4:** the switched output runs a short on-board cable to the 29 Pedals EUNA, now also on the Sideboard; the floor gap is crossed after the tuner, by a buffered signal.
 * **Hardware Role**: Master instrument switching router to select the active physical performance asset
 * **Power Hardware**: N/A (Fully Passive Mechanical Switching)
+* **Status**: Owned Physical Asset
+
+### 29 Pedals EUNA — relocated from the Mothership in v2.4
+* **Hardware Type**: Input Buffer and Line Driver Analog Hardware
+* **Physical Electronics**: High-Headroom Discrete Class-A Analog Buffer Circuitry
+* **Physical I/O**: 1/4" Mono TS Input Jack / 1/4" Mono TS Output Jack
+* **Ground Truth Path**: Short on-board 1/4" TS cable from the Morley ABC pedal's output (both on the Sideboard since v2.4)
+* **Hardware Role**: Base signal shaper and input line driver to eliminate cable capacitance loading
+* **Power Hardware**: 9VDC / 120mA Isolated DC Power Port
+* 🚩 **v2.4**: Sideboard power source not recorded ([[open-flags]] #36)
+* **Status**: Owned Physical Asset
+
+### Pigtronix Tuner — relocated from the Mothership in v2.4
+* **Hardware Type**: Chromatic Tuning and System Mute Digital Hardware
+* **Physical Electronics**: High-Visibility LED Matrix Tracking Circuitry
+* **Physical I/O**: 1/4" Mono TS Input Jack / 1/4" Mono TS Output Jack
+* **Ground Truth Path**: On-board cable from the EUNA output; tuner output crosses the board gap to the ML10X #1 input
+* **Hardware Role**: Provides precise pitch tracking and acts as a global physical system mute switch
+* **Power Hardware**: 9VDC / 100mA Isolated DC Power Port
+* 🚩 **v2.4**: Sideboard power source not recorded ([[open-flags]] #36)
 * **Status**: Owned Physical Asset
 
 ### Dunlop DVP4 Mini Expression — relocated from the Mothership in v2.0
@@ -385,19 +406,19 @@ This section establishes the terminal "Floor Station" hardware components, inter
 * **Power Hardware**: N/A (Fully Passive Transformer Isolation)
 * **Status**: Owned Physical Asset — **purchased in v2.0** (previously PENDING PURCHASE)
 
-> **v2.0 note:** Boss EV-30 (Advanced Dual-Expression Passive Parameter Control Pedal) has been removed from the Sideboard inventory entirely, with no replacement.
+> **v2.0 note:** Boss EV-30 (Advanced Dual-Expression Passive Parameter Control Pedal) has been removed from the Sideboard inventory entirely, with no replacement. **v2.4:** still owned and available as an optional second controller; not deployed ([[01.2a-switching-midi-architecture]]).
 
 > **v2.0 note:** Vires Supply (local Sideboard power distribution block) remains PENDING PURCHASE Requisition Target — unchanged.
 
 ## II. Physical Signal Chain & Umbilical Logic
 1. **Physical Instrument Entry (v2.0 — relocated)**: Input patch lines originating from the Meteora, Gretsch, and Dojo-DLX terminate directly into physical ports A, B, and C of the Morley ABC Pedal, now mounted on the **Sideboard**.
-2. **Physical Gap Crossing (v2.0 — new step)**: The Morley ABC's switched output crosses the stage floor gap via a 1/4" TS cable, terminating at the 29 Pedals EUNA input on the **Mothership**.
-3. **Physical Hardware Mute**: A physical jumper cable carries the EUNA signal into the input jack of the Pigtronix Tuner, establishing a dedicated master system mute.
-4. **Physical Mono Forge Input**: A physical patch line carries the un-muted instrument signal from the tuner directly into the analog input of Morningstar ML10X #1.
+2. **Physical Buffer (v2.4)**: The Morley ABC's switched output runs a short on-board cable to the 29 Pedals EUNA input, now on the **Sideboard**.
+3. **Physical Hardware Mute**: A jumper cable carries the EUNA signal into the Pigtronix Tuner, also on the Sideboard.
+4. **Physical Gap Crossing / Mono Forge Input**: A 1/4" TS cable carries the buffered signal from the tuner across the floor gap to the input of Morningstar ML10X #1.
 5. **Physical Pre-Amp Drive**: A physical patch line routes the automated output configuration of ML10X #1 straight into the main front instrument input jack of the Boss IR-2 simulator.
-6. **Physical Effects Loop (Send)**: A physical mono instrument cable routes the Boss IR-2 Send hardware port directly into the main analog input of Morningstar ML10X #2.
+6. **Physical Effects Loop (Send)**: The mono Boss IR-2 Send feeds Source Audio EQ2 Channel 2, whose output feeds the input of Morningstar ML10X #2.
 7. **Physical Stereo Split**: The analog path encounters the TC Mimiq Doubler within the parallel matrix loop, splitting the physical routing into a distinct spatial hardware stereo field.
-8. **Physical Effects Loop (Return)**: A physical TRS stereo patch line routes the final processed ambient mix from ML10X #2 directly back into the Return hardware jack of the Boss IR-2.
+8. **Physical Effects Loop (Return)**: A physical TRS stereo patch line routes the final processed ambient mix from ML10X #2 back into the Return jack of the Boss IR-2, with the Return set to stereo.
 9. **Physical Mothership Output**: Discrete physical TS cables carry the stereo outputs of the Boss IR-2 into a specialized Dual-TS to TRS Y-cable connector.
 10. **Physical Mothership Bridge**: The consolidated TRS hardware end of the Y-cable docks directly into the physical Mothership Saturnworks Bridge port.
 11. **Physical Umbilical Trunk**: Shielded lines and data lines cross the floor gap bundled inside a rugged, Techflex-sleeved hardware umbilical loom to terminate at the Sideboard Saturnworks Bridge.
@@ -405,7 +426,108 @@ This section establishes the terminal "Floor Station" hardware components, inter
 13. **Physical Terminal Transformation**: Balanced TS cables route the finalized loop performance from the outputs of the RC-500 directly into the high-impedance inputs of the Walrus Canvas Stereo DI box.
 14. **Physical Console Connection**: Shielded physical XLR stage cables exit the Walrus Canvas Stereo outputs, entering the floor box of the SACB-24x8x25 Stage Snake to terminate at the rear of the Behringer WING Rack console.
 
-> Note: steps 1–2 above are new in v2.0, adding a second gap-crossing (the raw switched instrument signal) alongside the pre-existing crossing at step 11 (the final processed stereo mix via the main umbilical trunk).
+> Note: in v2.4 the raw-instrument gap crossing of v2.0 is replaced by a buffered crossing (step 4), alongside the umbilical at step 11.
+
+
+---
+
+
+# 1.2a Switching, MIDI & Recovery Architecture (ML10X / MC6 Pro)
+
+New in v2.4. Source: Morningstar Engineering correspondence (signed "Ferman"), December 16, 2026, email thread "Technical Questions – Two ML10Xs and MC6 Pro Integration", reconciled against the handover of the same date. Hardware context: [[01.2-mothership-and-sideboard]]. MIDI cabling: [[01.8-bridge]].
+
+**Status key**
+* **CONFIRMED** — capability or limit stated by the manufacturer (or the named manual).
+* **ADOPTED** — Ghost Pipes operating decision.
+* **VALIDATED** — physically tested on this rig. **Nothing in this section is VALIDATED yet.**
+
+## I. ML10X Capabilities — CONFIRMED
+* Advanced mode connects nodes freely: a return can be used as a source with its send unconnected; parallel branches are processed independently and can each run through further loops before merging.
+* Signal splitting is native. Every input, send, return and output is buffered.
+* Branches merged into the same connection point are **averaged**: with two sources each sits at 50% (about 6 dB down).
+* The Output node has two connectors; branches wired to separate connectors are **summed**, which keeps level.
+* Output Tip and Output Ring can be routed independently (mono split to separate L/R without summing).
+* Impedance: inputs/returns 1 MΩ; sends/outputs about 100 Ω.
+* Maximum input: **4 Vpp at 9 V, 10 Vpp at 18 V** (about 8 dB more headroom at 18 V; dB figure calculated from the two levels).
+* No internal polarity inversion and no adjustable parallel mixing. Set blends at the pedal or with an external mixer.
+* Recombining independently processed signals can cause cancellation or comb filtering (inverted polarity or latency in one path).
+* Vintage-style fuzzes can behave differently behind a buffer (relevant to the Big Muff Pi 2).
+* Loops can only be reordered within their own ML10X. Each unit is edited in its own editor session.
+* Simple and Advanced are per-preset modes and can be mixed. Morningstar reports no known switching issues and no measured difference in switch time, mute duration or artifacts. Mute / Unmute / Toggle Mute are CC 7 / 8 / 9.
+
+## II. Syntax Error 2 — Candidate Architectures (neither VALIDATED)
+**Unit status:** used unit ordered December 15, 2026; not yet installed. See [[open-flags]] #24.
+
+**A — Dedicated wet/dry outputs**
+* C-Ring Send → Syntax Error 2 input; wet (L/MONO) → C-Ring Return; dry (R/DRY) → E-Ring Return; E-Ring Send disconnected.
+* Independent downstream processing, then recombination feeding the Boss IR-2.
+* Consumes C-Ring and the E-Ring Return.
+
+**B — Native ML10X split (preferred first bench test)**
+* Syntax Error 2 as a conventional C-Ring loop; the ML10X performs the parallel split.
+* Independent downstream processing, then recombination feeding the Boss IR-2. E-Ring stays available.
+* The dry path comes from the split, so set the pedal's mix for the wet branch (start fully wet).
+
+**Pedal facts (Alexander Syntax Error 2 manual v1.01)**
+* **9 V DC only**, center-negative, at least 250 mA, isolated; do not exceed 9.6 V. **Never connect it to an 18 V output.**
+* R/DRY outputs unaltered dry by default, in Mono and Sum modes only (in Stereo mode it is the right output).
+* Global setting `RPHASE` inverts R/DRY polarity — a possible fix for Architecture A before adding an external inverter.
+* MIDI: USB, or the MULTI jack set to MIDI with a MIDI-to-TRS adapter; channel set on the pedal. **No port or channel is assigned.**
+
+**Test before selecting:** phase, latency, gain balance, bypass behavior, preset switching, and averaging vs. summing.
+
+**Availability:** the JHS Hard Drive is removed, so C-Ring is free. Proposed v2.4 layout: B-Tip = EQ2 CH1, B-Ring = Gloamer, C-Ring = Syntax Error 2 (either architecture), E-Ring = spare, or the Architecture A dry return.
+
+## III. MIDI Architecture
+**ADOPTED** (keep the Quadra Thru topology in [[01.8-bridge]]):
+* MC6 Pro DIN Out → Quadra Thru → ML10X #1 In; ML10X #1 Thru → ML10X #2 In (the Thru link matches Morningstar's recommendation).
+* Unique MIDI channel **and** unique Device ID for each ML10X (values not yet assigned).
+* Dedicated MC6 Pro receive channel.
+* Explicit MIDI Thru Matrix: e.g. Ableton USB → DIN out, never back to USB.
+* MIDI Send Delay stays 0; add delay only when testing shows missed commands.
+* Explicit engage/disengage commands rather than blind toggles, where supported.
+
+**CONFIRMED limits**
+* The ML10X has MIDI In/Thru only and **cannot report** preset or loop state. MC6 Pro indicators show commanded or locally tracked state, not verified hardware state.
+* Incoming messages can update the MC6 Pro: PC changes banks; CC 2 / CC 3 engage/disengage preset toggles; CC 10–33 engage presets. Ableton automation must send matching updates where appropriate.
+* DIN MIDI is slow; batch carefully.
+
+## IV. Command Order — ADOPTED
+1. ML10X bank selection, where required
+2. ML10X preset
+3. Individual loop states, where supported
+4. External pedal presets
+5. Parameter CCs
+6. Expression
+
+## V. Emergency Recovery
+**CONFIRMED:** loss of MIDI leaves the current preset in place. Loss of ML10X power stops audio through that unit (buffers cannot be bypassed). On power return it boots to **B1P0**, not the last preset. One MC6 Pro PRO-model switch can send up to 32 messages.
+
+**ADOPTED:** reserve **Bank 1, Preset 0** on both ML10X units as a known playable baseline. Program an MC6 Pro **SAFE MODE** command that is:
+* present in every performance bank, on long press;
+* independent of Ableton;
+* restores both ML10X baseline presets, required pedal settings and intended MC6 Pro control states.
+
+Programming and testing are **pending**. SAFE MODE cannot restore audio through unpowered hardware.
+
+## VI. Firmware & USB — ADOPTED
+* Stable firmware for shows. Back up the MC6 Pro (all banks) and both ML10X units before any update. Record installed versions (**not yet recorded**).
+* No ML10X USB connections during performance (ground-loop noise). Keep hardware MIDI connected.
+
+**ML10X v1.2 beta — not a live dependency:** loop engage/bypass in Advanced presets; loop output Cut/Restore; Loop Bypass Persist.
+
+**Stable-firmware consequence:** loop engage/bypass works in Simple presets only. Architecture A and any parallel preset need Advanced mode, so their loop states must be built into presets (affects command step 3 and SAFE MODE).
+
+## VII. Expression
+* **ADOPTED:** the Dunlop DVP4 stays the primary pedal. The Boss EV-30 is an owned, available asset, not a deployed controller.
+* **CONFIRMED:** up to 32 messages per expression preset (PRO models), each with its own channel, CC, range and direction; bank- and switch-specific remapping; messages send on pedal movement; "Send CC on Engage" sends a fixed value and "Use Value from Expression" sends the current position; Expression Catchup, per CC, from MC6 Pro firmware v3.14.0.
+* A second pedal uses an Omniport and needs its own calibration.
+* **Pending:** Catchup and parameter-initialization testing.
+
+## VIII. Atmosphere Spillover
+**CONFIRMED:** Advanced presets have no automatic spillover, and Simple-mode spillover settings do not apply. Build trails into each destination preset by keeping the delay/reverb loop connected to the second Output-node connection point.
+
+**Pending:** check level changes, tail preservation, and whether new audio still feeds the previous effect.
 
 
 ---
@@ -1379,9 +1501,9 @@ This section establishes the definitive physical "Ground Truth" for all long-run
 Driven out of the active **Hardware** MIDI Solutions Quadra Thru box to establish clean data flow across the primary floor island.
 
 * **Master Ground Truth Path**: A physical 5-pin DIN cable routes from the Morningstar MC6 Pro MIDI OUT hardware jack directly into the MIDI IN hardware jack of the Quadra Thru box.
-* **Physical Hardware Lane 1 (The Routing Matrix)**: A physical 5-pin DIN cable routes from Output 1 of the Quadra Thru box into the Morningstar ML10X #1 MIDI IN port. A second physical 5-pin DIN cable loops from the ML10X #1 MIDI THRU port straight into the Morningstar ML10X #2 MIDI IN port. Focus: Automates matrix loop switching across both units.
+* **Physical Hardware Lane 1 (The Routing Matrix)**: A physical 5-pin DIN cable routes from Output 1 of the Quadra Thru box into the Morningstar ML10X #1 MIDI IN port. A second physical 5-pin DIN cable loops from the ML10X #1 MIDI THRU port straight into the Morningstar ML10X #2 MIDI IN port. Focus: Automates matrix loop switching across both units. v2.4: channels, Device IDs, Thru Matrix and recovery rules are in [[01.2a-switching-midi-architecture]]. EQ2 has a provisional path on Lane 3; Syntax Error 2 MIDI has no recorded port ([[open-flags]] #28).
 * **Physical Hardware Lane 2 (The Delay/Modulation Block)**: A physical 5-pin DIN cable links Output 2 of the Quadra Thru box into the Boss DD-500 MIDI IN port. Separate physical 5-pin DIN lines chain sequentially from the Boss DD-500 THRU port into the Boss RV-500 MIDI IN, and out from the RV-500 THRU port straight into the Strymon Mobius MIDI IN port. Focus: Delivers master clock data and structural preset changes.
-* **Physical Hardware Lane 3 (The Gain Block)**: A physical 5-pin DIN cable routes from Output 3 of the Quadra Thru box straight into the Boss OD-200 MIDI IN port. Focus: Automates drive models and gain adjustments.
+* **Physical Hardware Lane 3 (The Gain Block)** — 🚩 v2.4 PROVISIONAL: Quadra Thru Output 3 → EQ2 MIDI IN → EQ2 MIDI THRU → Boss OD-200 MIDI IN (previously Output 3 straight to the OD-200). The EQ2 has its own 5-pin DIN IN and THRU, so no adapter is needed. Focus: EQ presets for both channels, drive models and gain adjustments. See [[01.2-mothership-and-sideboard]].
 * **Physical Hardware Lane 4 (The Glitch Block)**: A physical 5-pin DIN-to-1/4" TRS (Type A) specialized adapter cable routes from Output 4 of the Quadra Thru box directly into the Red Panda Particle 2 1/4" TRS MIDI IN port. Focus: Passes expression scaling values and time divisions.
 
 ## III. The Sideboard & Expression Hardware (The Omniport Network)
@@ -1418,12 +1540,12 @@ This defines the absolute conflict-free physical map of the primary multi-conduc
 ## V. Section 1.8 Master Cabling Manifest (The External Bridges)
 * **24x8 XLR Low-Profile Stage Snake**: 1x Seismic Audio SACB-24x8x25 hardware trunk (25ft) | Connects all floor nodes directly to the 8U/10U Rack engine
 * **Cat6 Ethernet Cable (Rugged/Shielded)**: 2x Shielded Cat6 lines (25ft) | Carries long-run data streams for the U2EX60 MIDI and WING audio pipelines across the floor
-* **5-Pin DIN MIDI Cable**: 6x Standard DIN lines (1ft-3ft) | Interconnects the MC6 Pro, Quadra Thru, and floor processors across the Mothership
+* **5-Pin DIN MIDI Cable**: 6x Standard DIN lines (1ft-3ft; v2.3 count, the provisional EQ2 Lane 3 link adds one) | Interconnects the MC6 Pro, Quadra Thru, and floor processors across the Mothership
 * **5-Pin DIN to 1/4" TRS (Type A) Adapter**: 1x Custom adapter line (1ft-2ft) | Connects Quadra Thru Lane 4 directly to the Red Panda Particle 2 loop entry port
 * **1/4" TRS Control Cable**: 3x Balanced lines (2ft-4ft) | Specialized inter-board analog control routing links
 * **USB Type-B to Type-A Cable**: 1x Shielded data line (3ft-6ft) | Feeds the physical MC6 Pro controller directly into the local table transmitter extender
 * **XLR Male to Female Stage Cable**: 2x Shielded mic lines (15ft) | Connects standalone vocal and chaos microphones from stands to the main Snake Box ports
-* **Morley ABC–to–EUNA Cable** — new in v2.0: 1x 1/4" TS gap-crossing cable (Sideboard → Mothership), carries the switched raw instrument signal from the relocated Morley ABC pedal to the 29 Pedals EUNA input. See [[01.2-mothership-and-sideboard]] for context — an unbuffered high-Z signal over a longer run than the pre-v2.0 layout, so a shielded, low-capacitance cable is recommended.
+* **Pigtronix Tuner–to–ML10X #1 Cable** — v2.4: 1x 1/4" TS gap-crossing cable (Sideboard → Mothership), carrying the buffered signal. It replaces the v2.0 Morley ABC–to–EUNA crossing; EUNA now sits beside the Morley ABC on the Sideboard ([[01.2-mothership-and-sideboard]]).
 
 
 ---
@@ -1432,7 +1554,7 @@ This defines the absolute conflict-free physical map of the primary multi-conduc
 # Neural Ripple Concerns: v2.0 Consolidated Failure Modes
 
 * **Gain Staging (Dojo-DLX Factor)**: Calibrate ML10X #1 input levels specifically for high-voltage magnetic **Hardware** components to prevent overloading the discrete analog routing core.
-* **Umbilical EMI Risk**: High-fidelity **Physical** shielded cabling is mandatory across all 25ft runs to prevent cross-talk between high-speed data lines and high-gain audio blocks. **v2.0: this now also applies to the new Morley-ABC-to-EUNA gap-crossing cable** (see [[01.8-bridge]]), which carries an unbuffered high-Z instrument signal over a longer run than before.
+* **Umbilical EMI Risk**: High-fidelity **Physical** shielded cabling is mandatory across all 25ft runs to prevent cross-talk between high-speed data lines and high-gain audio blocks. **v2.4: this also applies to the tuner-to-ML10X #1 gap-crossing cable** (see [[01.8-bridge]]); the signal is now buffered by the EUNA before it crosses.
 * **The Manual Swap Bottleneck**: Completely resolved via the **Physical** deployment of the Morley ABC Pedal to swap analog input instruments dynamically without hot-swapping patch cords. *(Still valid in v2.0 — the pedal relocated to the Sideboard but its function is unchanged.)*
 * **Stage Bleed**: Aggressive **Hardware** gating and strict **Physical** microphone null placement are mandatory to protect lo-fi vocal elements from acoustic drum kit reflections.
 
@@ -1492,12 +1614,12 @@ From the October 7 list, hardware only: Entropy EM-4 → Entropy EM-HORN → Tri
 ---
 
 
-# 🚩 Open Flags — Chapter 01 (v2.3)
+# 🚩 Open Flags — Chapter 01 (v2.4)
 
 Running list of unresolved decisions and unconfirmed assumptions. Ask Claude for this list anytime — "what are the flags."
 
 1. **Martin X-Series acoustic routing** — [[01.3-acoustic-board|The Acoustic Board]] is deleted; the Martin needs a new DI/preamp path suited to its active/powered Fishman pickup. **UNRESOLVED — no hardware chosen yet.** See [[01.1-physical-instrument-manifest]].
-2. ~~Morley-ABC-to-EUNA cable~~ — RESOLVED. Registered in [[01.8-bridge]] Section V as a new 1/4" TS gap-crossing line.
+2. ~~Morley-ABC-to-EUNA cable~~ — RESOLVED. Registered in [[01.8-bridge]] Section V as a new 1/4" TS gap-crossing line. (v2.4: superseded; EUNA moved to the Sideboard and the crossing is now tuner → ML10X #1.)
 3. **1.1 internal cable length** — the Meteora/Gretsch instrument cable length spec may be stale now that the Morley ABC pedalboard sits at the Sideboard rather than the Mothership. **STILL OPEN.** See [[01.1-physical-instrument-manifest]].
 4. ~~1.8 Path 3A wording~~ — RESOLVED. Reworded to note it crosses the board gap.
 5. **Snake Inputs 11/12** — kept open/unassigned pending the Martin's replacement DI routing (Flag #1). Do not reassign yet.
@@ -1531,3 +1653,25 @@ Running list of unresolved decisions and unconfirmed assumptions. Ask Claude for
 20. 🚩 **iLok machine licenses — offline operation not verified** — Jeremy chose machine licenses on The Commodore (not a physical iLok key); the interpretation of his "ties to hard drive" answer as machine licenses is an assumption. Source-reported iLok/UA Connect plugins include Moog Mariana and MF-109S, Eventide Blackhole, Soundtoys Crystallizer (the highest-priority Ghost Pipes tool), Sonnox Oxford Inflator, and UAD ATR-102 / EL8. Before deployment verify: authorization works fully offline at performance time; activation count; behavior if the drive or machine changes. The live rig must never depend on the internet. [[01.7-workstation]] Recovery Map.
 21. **TODO — Workflow investigations (not purchases)** — (a) Ableton MCP / AI-to-Ableton integration (experimental; workstation-construction only; never a live dependency); (b) Ableton Live API / Max for Live capabilities, before buying more MIDI-generation software; (c) third-party Live 12 MIDI Tools — first establish what Live 12 Suite, Max for Live, InstaComposer 4, Pick Pocket, Dr. Fill, Maschine, and existing controllers already provide. [[01.7-workstation]] Master Wishlist.
 22. 🚩 **Hardware wishlist reconciliation** — [[01.9a-hardware-wishlist]] is new. Before any purchase: Triplegraph / Tensor / Entropy integration against SC16-I/O (see #16); LOM Geofón purchase state unverified; Tascam Portacapture X8 and Geofón belong in the physical manifest on purchase; SC88 / Stage I/O expansion unresolved. Also: the file is named `01.9a-` so the compiled-edition build script's alphabetical sort keeps it after 01.9 — a name of `01.10-` would sort before 01.2 unless the script's sort is made numeric.
+23. ~~**KF-01 physical inventory is out of date**~~ — RESOLVED December 16, 2026. Removal, relocation and addition list confirmed by Jeremy; see [[01.2-mothership-and-sideboard]].
+24. 🚩 **Syntax Error 2 final routing** — Architecture A or B; B is the first bench test. Unit ordered December 15, not yet installed. [[01.2a-switching-midi-architecture]] II.
+25. 🚩 **Wet/dry phase, latency and gain balance** — untested. [[01.2a-switching-midi-architecture]] II.
+26. 🚩 **ML10X averaging vs. summing** — compare level and clipping behavior on the bench.
+27. 🚩 **18V deployment** — verify toggle settings, polarity and actual draw (ML10X 160mA minimum against 250mA available per output); re-tally all 9V loads across LVL12 and LVL5; confirm LVL5 installed.
+28. 🚩 **EQ2 and Syntax Error 2 MIDI connectivity** — EQ2 provisionally on Lane 3 (Quadra Thru output 3 → EQ2 → OD-200); verify, assign a channel, and check whether the OD-200 still receives MIDI with the EQ2 unpowered. Syntax Error 2 has no port or channel. [[01.8-bridge]].
+29. 🚩 **MC6 Pro state sync with Ableton** — the ML10X cannot report state.
+30. 🚩 **SAFE MODE** — programming and recovery testing pending, including behavior with Advanced-mode presets on stable firmware.
+31. 🚩 **Expression Catchup and parameter initialization** — confirm MC6 Pro firmware is v3.14.0 or later and test.
+32. 🚩 **Advanced-mode spillover** — build and test trails per destination preset.
+33. 🚩 **ML10X v1.2** — await stable release, then evaluate. Installed firmware versions not yet recorded.
+34. 🚩 **Mono Forge loop layout** — proposed: B-Tip EQ2 CH1, B-Ring Gloamer, C-Ring Syntax Error 2, E-Ring spare or Architecture A dry return. Validate on the bench; recount insert, patch and power cables.
+35. 🚩 **EQ2 split-channel bench validation** ([[01.2-mothership-and-sideboard]]):
+    * Both jack pairs stay separate (no bleed or ground noise) through preset changes and bypass.
+    * The IR-2 returns stereo.
+    * Lowering CH2 lets existing delay and reverb tails decay.
+    * With CH1 as gate source and B-Tip out of the route, CH2 still passes audio.
+    * Behavior of CH2 when the EQ2 loses power; include a flat EQ2 preset in SAFE MODE (#30).
+    * Source Audio's documentation of Stereo In, Stereo Out for pre-amp plus FX-loop inserts: not found in the manual copy consulted.
+36. 🚩 **Sideboard power for EUNA and tuner** — 120mA and 100mA at 9V, no recorded source; the Vires Supply distribution block is still pending purchase.
+37. ~~**Mothership 9V output count**~~ — RESOLVED December 16, 2026. Jeremy confirmed the count: 15 pedals on 9V outputs (10 LVL12 + 5 LVL5) and 2 ML10X on the switchable outputs, 17 total.
+38. 🚩 **MC6 Pro power source** — not among the 17 outputs; record how it is powered. It must stay powered without Ableton for SAFE MODE.

@@ -14,4 +14,4 @@ Ongoing Ghost Pipes Source of Truth — hardware, DAW, MIDI, and software planni
 3. When working with Claude in a Cowork session, keep this folder connected via the device bridge — Claude reads and writes these same files directly, no copy/paste.
 
 ## Status
-Current project status, decisions, and architecture live in `/chapter-01/` — currently v2.3 (see `chapter-01/00-README.md` for the version and revision notes). See `chapter-01/open-flags.md` for unresolved items. A compiled single-file edition (`GHOST_PIPES_CODEX_V{X.X}_CHAPTER_01.md`) is generated from `chapter-01/` for tools that prefer one document.
+Current project status, decisions, and architecture live in `/chapter-01/` — currently v2.4 (see `chapter-01/00-README.md` for the version and revision notes). See `chapter-01/open-flags.md` for unresolved items. A compiled single-file edition (`GHOST_PIPES_CODEX_V{X.X}_CHAPTER_01.md`) is generated from `chapter-01/` for tools that prefer one document.
