@@ -56,6 +56,7 @@ Running list of unresolved decisions and unconfirmed assumptions. Ask Claude for
     * With CH1 as gate source and B-Tip out of the route, CH2 still passes audio.
     * Behavior of CH2 when the EQ2 loses power; include a flat EQ2 preset in SAFE MODE (#30).
     * Source Audio's documentation of Stereo In, Stereo Out for pre-amp plus FX-loop inserts: not found in the manual copy consulted.
-36. 🚩 **Sideboard power for EUNA and tuner** — 120mA and 100mA at 9V, no recorded source; the Vires Supply distribution block is still pending purchase.
+36. 🚩 **Sideboard power** — EUNA (120mA), tuner (100mA) and MC6 Pro (listed 500mA) at 9V have no recorded source; the Vires Supply distribution block is still pending purchase. The MC6 Pro can also run from USB, but supply through this USB path is unverified. It must stay powered without Ableton for SAFE MODE.
 37. ~~**Mothership 9V output count**~~ — RESOLVED December 16, 2026. Jeremy confirmed the count: 15 pedals on 9V outputs (10 LVL12 + 5 LVL5) and 2 ML10X on the switchable outputs, 17 total.
-38. 🚩 **MC6 Pro power source** — not among the 17 outputs; record how it is powered. It must stay powered without Ableton for SAFE MODE.
+38. ~~**MC6 Pro power source (Mothership)**~~ — MOVED December 16, 2026: the MC6 Pro is on the Sideboard; power tracked in #36.
+39. 🚩 **MC6 Pro gap crossings** — the 5-pin DIN line to the Quadra Thru and the USB line to the U2EX60 transmitter now cross the board gap. Confirm cable lengths and umbilical routing, or decide whether the MIDI U2EX60 transmitter also moves to the Sideboard.
